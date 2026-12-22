@@ -1,0 +1,854 @@
+[
+  {
+    "id": "ch-p1-01",
+    "type": "micro_reto",
+    "nodeCode": "P1-N1-01",
+    "pillar": "P1_CIVIL",
+    "level": 1,
+    "isTimeBarCritical": false,
+    "prompt": "En una obra privada, el Residente de Obra y el Supervisor firman un acta modificando el plazo contractual y el precio de una partida, sin contar con poder especial del representante legal del Comitente. Según el régimen del Acto Jurídico en el Código Civil peruano, ¿cuál es la consecuencia jurídica principal respecto del Comitente?",
+    "options": [
+      "El acto es válido y vinculante automáticamente por tratarse de personal técnico en obra.",
+      "El acto es ineficaz respecto del Comitente (falso procurador, art. 161 CC), salvo ratificación expresa o tácita.",
+      "El acto es nulo de pleno derecho por objeto jurídicamente imposible."
+    ],
+    "correctIndex": 1,
+    "xpReward": 20,
+    "goldReward": 10,
+    "hpPenalty": 2,
+    "hintMpCost": 15,
+    "hintText": "Revisa la diferencia entre nulidad estructural y la ineficacia por exceso o defecto de representación (art. 161 del Código Civil).",
+    "feedback": {
+      "sourceTitle": "Acto Jurídico (Castillo Freyre & Molina, 2026)",
+      "normOrClause": "Art. 161 del Código Civil peruano",
+      "explanation": "El acto celebrado por quien excede las facultades conferidas o carece de representación no es nulo per se, sino ineficaz frente al supuesto representado, pudiendo ser ratificado por este (art. 162 CC)."
+    }
+  },
+  {
+    "id": "ch-p1-02",
+    "type": "micro_reto",
+    "nodeCode": "P1-N2-02",
+    "pillar": "P1_CIVIL",
+    "level": 2,
+    "isTimeBarCritical": true,
+    "prompt": "La Entidad notifica el rechazo de una solicitud de Ampliación de Plazo en una obra pública. El Contratista deja transcurrir el plazo perentorio de 30 días hábiles sin someter la controversia a JRD o arbitraje. ¿Qué ocurre?",
+    "options": [
+      "Opera la prescripción extintiva: el derecho subsiste como obligación natural, pero la Entidad debe alegarla como defensa.",
+      "Opera la caducidad: se extingue tanto la acción como el derecho sustantivo, y puede declararse incluso de oficio.",
+      "El plazo se suspende automáticamente hasta la liquidación final de obra."
+    ],
+    "correctIndex": 1,
+    "xpReward": 30,
+    "goldReward": 15,
+    "hpPenalty": 5,
+    "hintMpCost": 15,
+    "hintText": "En contratación pública peruana, los plazos para impugnar ampliaciones de plazo, adicionales o liquidación son de caducidad (arts. 2003-2006 CC).",
+    "feedback": {
+      "sourceTitle": "Prescripción y caducidad (Mario Castillo Freyre, 2026)",
+      "normOrClause": "Arts. 2003 y 2006 del Código Civil / LCE",
+      "explanation": "La caducidad extingue el derecho y la acción correspondiente, no admite interrupción ni suspensión (salvo imposibilidad de reclamar ante tribunal peruano) y el tribunal arbitral puede apreciarla de oficio."
+    }
+  },
+  {
+    "id": "ch-p1-03",
+    "type": "micro_reto",
+    "nodeCode": "P1-N2-01",
+    "pillar": "P1_CIVIL",
+    "level": 2,
+    "isTimeBarCritical": false,
+    "prompt": "Durante 8 meses de obra, el Comitente tramitó y pagó 4 variaciones notificadas por correo electrónico simple, pese a que la cláusula 13 exige carta notarial física. Al noveno mes, rechaza una quinta variación alegando nulidad formal del aviso. ¿Qué doctrina civil protege al Contratista?",
+    "options": [
+      "La doctrina de los actos propios (venire contra factum proprium), derivada de la buena fe y la confianza legítima.",
+      "La teoría de la imprevisión o excesiva onerosidad de la prestación.",
+      "El principio de separabilidad del convenio arbitral."
+    ],
+    "correctIndex": 0,
+    "xpReward": 30,
+    "goldReward": 15,
+    "hpPenalty": 2,
+    "hintMpCost": 15,
+    "hintText": "Observa la contradicción entre una conducta previa jurídicamente relevante que generó confianza legítima y una pretensión posterior incoherente.",
+    "feedback": {
+      "sourceTitle": "La doctrina de los actos propios en el derecho contractual en el Perú (Cecilia O'Neill, 2021)",
+      "normOrClause": "Art. 1362 del Código Civil (Buena Fe)",
+      "explanation": "La conducta previa reiterada y vinculante del Comitente generó una confianza legítima en el Contratista; desconocerla abruptamente en el noveno mes vulnera la buena fe contractual (venire contra factum proprium)."
+    }
+  },
+  {
+    "id": "ch-p1-04",
+    "type": "caza_error",
+    "nodeCode": "P1-N3-01",
+    "pillar": "P1_CIVIL",
+    "level": 3,
+    "context": "Revisa esta cláusula sobre circunstancias inesperadas redactada en un contrato de obra privada:",
+    "clauseText": "Ante cualquier evento extraordinario e imprevisible que torne el cumplimiento excesivamente oneroso, el Contratista quedará liberado de ejecutar la obra por fuerza mayor, extinguiéndose el contrato de pleno derecho.",
+    "segments": [
+      {
+        "id": "s1",
+        "text": "Ante cualquier evento extraordinario e imprevisible"
+      },
+      {
+        "id": "s2",
+        "text": "que torne el cumplimiento excesivamente oneroso,"
+      },
+      {
+        "id": "s3",
+        "text": "el Contratista quedará liberado de ejecutar la obra por fuerza mayor, extinguiéndose el contrato de pleno derecho."
+      }
+    ],
+    "flawedSegmentId": "s3",
+    "xpReward": 35,
+    "goldReward": 20,
+    "hpPenalty": 3,
+    "feedback": {
+      "sourceTitle": "Excesiva onerosidad, hardship y cláusula hardship (Sergio García Long, Foro Jurídico N° 20)",
+      "normOrClause": "Art. 1440 CC vs. Art. 1315 CC",
+      "explanation": "El error está en confundir excesiva onerosidad (hardship) con fuerza mayor. En la excesiva onerosidad la prestación sigue siendo posible (aunque gravosa) y el remedio es la renegociación/revisión judicial o arbitral (art. 1440 CC), no la liberación automática por imposibilidad."
+    }
+  },
+  {
+    "id": "ch-p2-01",
+    "type": "micro_reto",
+    "nodeCode": "P2-N1-01",
+    "pillar": "P2_RESPONSABILIDAD",
+    "level": 1,
+    "isTimeBarCritical": false,
+    "prompt": "En un contrato de obra regido por el Código Civil peruano, el Contratista incumple un hito por culpa leve (descoordinación menor de un subcontratista). ¿De qué daños responde según el artículo 1321 del Código Civil?",
+    "options": [
+      "De todos los daños inmediatos y mediatos, previsibles e imprevisibles.",
+      "Únicamente de los daños que podían preverse al tiempo en que la obligación fue contraída.",
+      "Queda exento de responsabilidad porque la culpa leve no es indemnizable en contratos de obra."
+    ],
+    "correctIndex": 1,
+    "xpReward": 20,
+    "goldReward": 10,
+    "hpPenalty": 2,
+    "hintMpCost": 15,
+    "hintText": "El art. 1321 CC distingue el alcance de la indemnización según haya culpa leve o dolo/culpa inexcusable.",
+    "feedback": {
+      "sourceTitle": "Tratado de Derecho de las Obligaciones - Tomo III (Castillo Freyre & Osterling, 2026)",
+      "normOrClause": "Art. 1321 del Código Civil peruano",
+      "explanation": "Si la inejecución obedece a culpa leve, el resarcimiento se limita al daño que podía preverse al tiempo en que la obligación fue contraída. Solo en caso de dolo o culpa inexcusable se responde también de los daños imprevisibles."
+    }
+  },
+  {
+    "id": "ch-p2-02",
+    "type": "micro_reto",
+    "nodeCode": "P2-N2-01",
+    "pillar": "P2_RESPONSABILIDAD",
+    "level": 2,
+    "isTimeBarCritical": false,
+    "prompt": "Un Contratista reclama ampliación de plazo y exoneración de penalidades alegando lluvias intensas en febrero en la sierra central del Perú. ¿Qué criterio es determinante para calificar el evento como caso fortuito o fuerza mayor bajo el art. 1315 CC?",
+    "options": [
+      "Basta acreditar que llovió más de lo esperado en el presupuesto de obra.",
+      "Debe probarse que el evento fue extraordinario (fuera de lo común estadísticamente), imprevisible e irresistible, y que causó directamente el atraso.",
+      "Es suficiente con que el Supervisor haya anotado la lluvia en el cuaderno de obra."
+    ],
+    "correctIndex": 1,
+    "xpReward": 25,
+    "goldReward": 12,
+    "hpPenalty": 2,
+    "hintMpCost": 15,
+    "hintText": "Las lluvias estacionales previsibles no califican como extraordinarias salvo que superen objetivamente los registros históricos.",
+    "feedback": {
+      "sourceTitle": "Tratado de Derecho de las Obligaciones - Tomo III (Castillo Freyre & Osterling, 2026)",
+      "normOrClause": "Art. 1315 del Código Civil peruano",
+      "explanation": "Para configurar caso fortuito o fuerza mayor se exigen los tres requisitos copulativos (extraordinario, imprevisible e irresistible) más el nexo causal directo con la imposibilidad temporal o definitiva de ejecutar la prestación."
+    }
+  },
+  {
+    "id": "ch-p2-03",
+    "type": "micro_reto",
+    "nodeCode": "P2-N2-02",
+    "pillar": "P2_RESPONSABILIDAD",
+    "level": 2,
+    "isTimeBarCritical": false,
+    "prompt": "El Comitente aplica el tope máximo del 10% de penalidad por mora por un retraso de 5 días en la entrega final de una planta, pese a que ya venía operando el 95% de la capacidad tras una toma de posesión parcial. ¿Qué herramienta del Código Civil peruano puede invocar el Contratista?",
+    "options": [
+      "La reducción equitativa de la cláusula penal manifiestamente excesiva o por cumplimiento parcial/irregular (art. 1346 CC).",
+      "La nulidad absoluta de toda cláusula penal en contratos de construcción.",
+      "La conversión automática de la penalidad en lucro cesante."
+    ],
+    "correctIndex": 0,
+    "xpReward": 30,
+    "goldReward": 15,
+    "hpPenalty": 2,
+    "hintMpCost": 15,
+    "hintText": "Recuerda que la facultad moderadora del juez o árbitro frente a penalidades desproporcionadas está regulada en el art. 1346 CC.",
+    "feedback": {
+      "sourceTitle": "Tratado de Derecho de las Obligaciones - Tomo III (Castillo Freyre & Osterling, 2026)",
+      "normOrClause": "Art. 1346 del Código Civil peruano",
+      "explanation": "El art. 1346 CC permite al juez o tribunal arbitral, a solicitud del deudor, reducir equitativamente la pena cuando sea manifiestamente excesiva o cuando la obligación principal hubiese sido en parte o irregularmente cumplida."
+    }
+  },
+  {
+    "id": "ch-p2-04",
+    "type": "caza_error",
+    "nodeCode": "P2-N3-01",
+    "pillar": "P2_RESPONSABILIDAD",
+    "level": 3,
+    "context": "Identifica el error conceptual en este párrafo de un memorial de demanda sobre daños en construcción:",
+    "clauseText": "Habiendo demostrado que la Entidad ordenó 3 cambios de diseño, queda automáticamente probado que el Contratista sufrió una pérdida de productividad (disruption) equivalente al 18% del costo directo de mano de obra.",
+    "segments": [
+      {
+        "id": "s1",
+        "text": "Habiendo demostrado que la Entidad ordenó 3 cambios de diseño,"
+      },
+      {
+        "id": "s2",
+        "text": "queda automáticamente probado que el Contratista sufrió una pérdida de productividad (disruption)"
+      },
+      {
+        "id": "s3",
+        "text": "equivalente al 18% del costo directo de mano de obra."
+      }
+    ],
+    "flawedSegmentId": "s2",
+    "xpReward": 35,
+    "goldReward": 20,
+    "hpPenalty": 3,
+    "feedback": {
+      "sourceTitle": "Volumen 122 - La disrupción y el atraso (Yuri Vega Mere, 2025)",
+      "normOrClause": "Prueba de causalidad y cuantificación (Measured Mile)",
+      "explanation": "La disrupción nunca se presume ni queda probada automáticamente por la existencia de variaciones. Exige probar el nexo causal entre el evento y la pérdida de rendimiento (idealmente mediante el método 'measured mile' comparando tramos impactados y no impactados)."
+    }
+  },
+  {
+    "id": "ch-p3-01",
+    "type": "micro_reto",
+    "nodeCode": "P3-N1-01",
+    "pillar": "P3_CONSTRUCCION",
+    "level": 1,
+    "isTimeBarCritical": false,
+    "prompt": "Existe una contradicción técnica entre las Especificaciones Técnicas y un Plano de detalle en un proyecto de construcción. ¿Qué mecanismo contractual resuelve cuál documento prevalece?",
+    "options": [
+      "El criterio discrecional del Residente de Obra.",
+      "La cláusula de Orden de Prelación (Priority of Documents) prevista en el contrato.",
+      "Siempre prevalece el presupuesto referencial sobre los planos."
+    ],
+    "correctIndex": 1,
+    "xpReward": 20,
+    "goldReward": 10,
+    "hpPenalty": 2,
+    "hintMpCost": 15,
+    "hintText": "En la arquitectura documental de un contrato de obra (ej. Subcláusula 1.5 FIDIC), se fija una jerarquía expresa.",
+    "feedback": {
+      "sourceTitle": "Índice Nivel 1.2 - Estructura documental y orden de prelación",
+      "normOrClause": "Cláusula de Priority of Documents (ej. FIDIC 1.5)",
+      "explanation": "Los contratos de construcción establecen un orden de prelación jerárquico entre acuerdo contractual, condiciones particulares, generales, especificaciones y planos para resolver ambigüedades o contradicciones."
+    }
+  },
+  {
+    "id": "ch-p3-02",
+    "type": "micro_reto",
+    "nodeCode": "P3-N2-03",
+    "pillar": "P3_CONSTRUCCION",
+    "level": 2,
+    "isTimeBarCritical": true,
+    "prompt": "En un contrato NEC3 / NEC4 ECC, el Contratista detecta un riesgo potencial de interferencia de servicios públicos que podría encarecer o retrasar la obra. ¿Qué herramienta debe activar de inmediato para evitar sanciones en la valoración de un futuro Evento Compensable?",
+    "options": [
+      "Esperar a que ocurra el atraso y presentar un Global Claim al cierre.",
+      "Emitir una Alerta Temprana (Early Warning) bajo la cláusula 15/16 para convocar a reunión de reducción de riesgos.",
+      "Suspender los trabajos unilateralmente sin aviso."
+    ],
+    "correctIndex": 1,
+    "xpReward": 30,
+    "goldReward": 15,
+    "hpPenalty": 5,
+    "hintMpCost": 15,
+    "hintText": "En NEC, omitir una Early Warning reduce el monto evaluado del Evento Compensable (cláusula 61.5 / 63.7).",
+    "feedback": {
+      "sourceTitle": "Volumen 131 - Contratos NEC para abogados (2025)",
+      "normOrClause": "NEC3/NEC4 Cláusula 15/16 (Early Warning)",
+      "explanation": "La Alerta Temprana es un deber colaborativo esencial en NEC; si el Contratista no la emite cuando un contratista experimentado lo habría hecho, el Project Manager evalúa el Evento Compensable como si sí se hubiera dado aviso oportuno."
+    }
+  },
+  {
+    "id": "ch-p3-03",
+    "type": "micro_reto",
+    "nodeCode": "P3-N2-02",
+    "pillar": "P3_CONSTRUCCION",
+    "level": 2,
+    "isTimeBarCritical": false,
+    "prompt": "En un análisis de retrasos (Delay Analysis), ocurren simultáneamente dos eventos que afectan la ruta crítica en la misma ventana temporal: uno atribuible al Comitente y otro al Contratista (Concurrent Delay). Según la práctica estándar del SCL Delay & Disruption Protocol, ¿cuál es el efecto típico?",
+    "options": [
+      "El Contratista tiene derecho a EOT (extensión de plazo) para evitar penalidades, pero generalmente no a costos de prolongación por el periodo concurrente.",
+      "El Contratista pierde la EOT y además paga penalidades dobles.",
+      "El Comitente debe pagar EOT y 100% de mayores gastos generales."
+    ],
+    "correctIndex": 0,
+    "xpReward": 30,
+    "goldReward": 15,
+    "hpPenalty": 2,
+    "hintMpCost": 15,
+    "hintText": "Distingue entre el derecho a tiempo (neutralizar LDs por Prevention Principle) y el derecho a dinero (prolongation cost).",
+    "feedback": {
+      "sourceTitle": "Glosario Intermedio & Avanzado / SCL Delay Protocol 2nd Ed.",
+      "normOrClause": "SCL Protocol Core Principle 10 & 14",
+      "explanation": "Bajo el enfoque estándar del SCL Protocol, la concurrencia no priva al Contratista de la EOT (salvaguardando el Prevention Principle), pero le impide recuperar costos de prolongación en la medida en que habría incurrido en ellos de todos modos por su propio atraso."
+    }
+  },
+  {
+    "id": "ch-p3-04",
+    "type": "caza_error",
+    "nodeCode": "P3-N2-01",
+    "pillar": "P3_CONSTRUCCION",
+    "level": 2,
+    "context": "Detecta la trampa de caducidad en esta cláusula de reclamaciones inspirada en FIDIC Subcláusula 20.1:",
+    "clauseText": "El Contratista notificará cualquier evento que dé derecho a EOT o pago adicional dentro de los 28 días desde que tuvo conocimiento del evento; si no lo hiciera, el plazo de notificación se prorrogará automáticamente hasta la liquidación final, conservando intacto su entitlement.",
+    "segments": [
+      {
+        "id": "s1",
+        "text": "El Contratista notificará cualquier evento que dé derecho a EOT o pago adicional dentro de los 28 días desde que tuvo conocimiento del evento;"
+      },
+      {
+        "id": "s2",
+        "text": "si no lo hiciera, el plazo de notificación se prorrogará automáticamente hasta la liquidación final,"
+      },
+      {
+        "id": "s3",
+        "text": "conservando intacto su entitlement."
+      }
+    ],
+    "flawedSegmentId": "s2",
+    "xpReward": 30,
+    "goldReward": 15,
+    "hpPenalty": 5,
+    "feedback": {
+      "sourceTitle": "Glosario Intermedio (Time Bar & Condition Precedent) / Vol. 126",
+      "normOrClause": "FIDIC Subcláusula 20.1 / 20.2 (Time-bar)",
+      "explanation": "En el régimen de 'condition precedent' (time-bar), omitir la notificación dentro del plazo (ej. 28 días en FIDIC o 8 semanas en NEC 61.3) extingue el derecho (entitlement) del Contratista, jamás lo prorroga automáticamente."
+    }
+  },
+  {
+    "id": "ch-p4-01",
+    "type": "micro_reto",
+    "nodeCode": "P4-N1-01",
+    "pillar": "P4_ARBITRAJE",
+    "level": 1,
+    "isTimeBarCritical": false,
+    "prompt": "Una parte demanda la nulidad integral del contrato de obra y sostiene que, por ello, el Tribunal Arbitral carece de competencia para conocer el caso. ¿Qué principios del D.L. 1071 protegen la jurisdicción del Tribunal?",
+    "options": [
+      "El principio de doble instancia y cosa juzgada.",
+      "Los principios de separabilidad del convenio arbitral y Kompetenz-Kompetenz (art. 41 D.L. 1071).",
+      "El principio de inmutabilidad de la cláusula penal."
+    ],
+    "correctIndex": 1,
+    "xpReward": 20,
+    "goldReward": 10,
+    "hpPenalty": 2,
+    "hintMpCost": 15,
+    "hintText": "El convenio arbitral es autónomo respecto del contrato principal que lo contiene, y el tribunal decide primero sobre su propia competencia.",
+    "feedback": {
+      "sourceTitle": "D.L. 1071 - Ley de Arbitraje del Perú",
+      "normOrClause": "Art. 41 del D.L. 1071",
+      "explanation": "La separabilidad implica que la nulidad del contrato principal no acarrea automáticamente la del convenio arbitral; y Kompetenz-Kompetenz faculta al Tribunal Arbitral a decidir exclusivamente sobre su propia competencia."
+    }
+  },
+  {
+    "id": "ch-p4-02",
+    "type": "micro_reto",
+    "nodeCode": "P4-N2-02",
+    "pillar": "P4_ARBITRAJE",
+    "level": 2,
+    "isTimeBarCritical": true,
+    "prompt": "El Comitente resuelve arbitrariamente el contrato de obra y notifica al banco la ejecución inmediata de la carta fianza de fiel cumplimiento por S/ 8 millones, cuando el Tribunal Arbitral aún no se ha constituido. ¿Cuál es la vía más efectiva en sede arbitral?",
+    "options": [
+      "Esperar 4 meses a que se instale el Tribunal Arbitral y luego pedir pruebas de oficio.",
+      "Solicitar una medida cautelar ante un Árbitro de Emergencia (o juez antes de la constitución del tribunal, art. 47 D.L. 1071) para suspender la ejecución de la fianza.",
+      "Presentar una denuncia penal por estafa contra el banco."
+    ],
+    "correctIndex": 1,
+    "xpReward": 30,
+    "goldReward": 15,
+    "hpPenalty": 4,
+    "hintMpCost": 15,
+    "hintText": "El art. 47.4 D.L. 1071 y los reglamentos arbitrales modernos (CCL/PUCP) prevén tutela cautelar previa o Árbitro de Emergencia.",
+    "feedback": {
+      "sourceTitle": "Tratado de Arbitraje - Tomo II (Mario Castillo Freyre, 2026)",
+      "normOrClause": "Art. 47 del D.L. 1071 / Árbitro de Emergencia",
+      "explanation": "La tutela cautelar previa (vía Árbitro de Emergencia o judicial ante-litem con posterior convalidación arbitral) es la herramienta idónea para frenar la ejecución abusiva de cartas fianza acreditando verosimilitud, peligro en la demora y contracautela."
+    }
+  },
+  {
+    "id": "ch-p4-03",
+    "type": "micro_reto",
+    "nodeCode": "P4-N2-01",
+    "pillar": "P4_ARBITRAJE",
+    "level": 2,
+    "isTimeBarCritical": true,
+    "prompt": "Bajo un contrato FIDIC con DAAB, el Board emite una decisión favorable al Contratista ordenando el pago de US$ 1.2M. El Comitente no emite su Notice of Dissatisfaction (NoD) dentro de los 28 días contractuales. ¿Cuál es el estatus de esa decisión?",
+    "options": [
+      "Es meramente orientativa y no exigible.",
+      "Se vuelve definitiva y vinculante (final and binding) para ambas partes.",
+      "Caduca automáticamente si no se ratifica en arbitraje."
+    ],
+    "correctIndex": 1,
+    "xpReward": 30,
+    "goldReward": 15,
+    "hpPenalty": 5,
+    "hintMpCost": 15,
+    "hintText": "Revisa las reglas de 'DAAB finality mechanics' y el rol del Notice of Dissatisfaction en FIDIC.",
+    "feedback": {
+      "sourceTitle": "Volumen 126 (JRD/DABs y FIDIC, 2026) / Glosario Avanzado",
+      "normOrClause": "FIDIC Subcláusula 21.4 (Notice of Dissatisfaction)",
+      "explanation": "Si ninguna parte emite el Notice of Dissatisfaction dentro del plazo (28 días), la decisión del DAAB adquiere carácter definitivo y vinculante (final and binding), impidiendo reabrir el fondo en arbitraje."
+    }
+  },
+  {
+    "id": "ch-p4-04",
+    "type": "caza_error",
+    "nodeCode": "P4-N3-02",
+    "pillar": "P4_ARBITRAJE",
+    "level": 3,
+    "context": "Revisa este argumento en un recurso de anulación de laudo arbitral ante la Corte Superior:",
+    "clauseText": "Solicitamos la anulación del laudo al amparo del artículo 63.1.b del D.L. 1071 por indebida motivación, dado que el Tribunal Arbitral valoró erróneamente el informe pericial de ruta crítica y debió acoger la metodología Windows Analysis en lugar de TIA.",
+    "segments": [
+      {
+        "id": "s1",
+        "text": "Solicitamos la anulación del laudo al amparo del artículo 63.1.b del D.L. 1071 por indebida motivación,"
+      },
+      {
+        "id": "s2",
+        "text": "dado que el Tribunal Arbitral valoró erróneamente el informe pericial de ruta crítica"
+      },
+      {
+        "id": "s3",
+        "text": "y debió acoger la metodología Windows Analysis en lugar de TIA."
+      }
+    ],
+    "flawedSegmentId": "s2",
+    "xpReward": 35,
+    "goldReward": 20,
+    "hpPenalty": 3,
+    "feedback": {
+      "sourceTitle": "Volumen 127 - Remedios que sí curan (2026)",
+      "normOrClause": "Art. 62.2 y 63.1.b del D.L. 1071",
+      "explanation": "El recurso de anulación prohíbe al Poder Judicial revisar el fondo de la controversia o el criterio valorativo de los árbitros sobre la prueba técnica (art. 62.2 D.L. 1071). Discrepar de la metodología pericial elegida no configura falta de motivación."
+    }
+  },
+  {
+    "id": "ch-p1-05",
+    "type": "micro_reto",
+    "nodeCode": "P1-N1-02",
+    "pillar": "P1_CIVIL",
+    "level": 1,
+    "isTimeBarCritical": false,
+    "prompt": "En un contrato de obra bajo el Código Civil peruano, ¿cuál es la diferencia esencial entre el contrato de obra (art. 1771 CC) y la locación de servicios (art. 1764 CC)?",
+    "options": [
+      "En el contrato de obra el contratista asume una obligación de resultado (entregar una obra determinada), mientras que en la locación de servicios asume una obligación de medios.",
+      "La locación de servicios solo aplica al Estado y el contrato de obra solo a privados.",
+      "En el contrato de obra no existe responsabilidad por vicios ocultos."
+    ],
+    "correctIndex": 0,
+    "xpReward": 20,
+    "goldReward": 10,
+    "hpPenalty": 2,
+    "hintMpCost": 15,
+    "hintText": "Piensa en la distinción clásica entre obligación de medios y obligación de resultado en el Libro VII del Código Civil.",
+    "feedback": {
+      "sourceTitle": "Código Civil Peruano (Arts. 1764 y 1771)",
+      "normOrClause": "Arts. 1764 y 1771 del Código Civil",
+      "explanation": "El contratista se obliga a hacer una obra determinada (resultado), asumiendo el riesgo de su ejecución hasta la entrega, a diferencia del locador que presta servicios sin prometer un resultado material específico."
+    }
+  },
+  {
+    "id": "ch-p1-06",
+    "type": "micro_reto",
+    "nodeCode": "P1-N2-01",
+    "pillar": "P1_CIVIL",
+    "level": 2,
+    "isTimeBarCritical": false,
+    "prompt": "Al interpretar una cláusula ambigua en un contrato internacional de construcción sometido a derecho civil (civil law) frente a un contrato bajo derecho inglés (common law), ¿cuál es la principal diferencia señalada por Sam Moss en el Volumen 122?",
+    "options": [
+      "El civil law prioriza la común intención de las partes y permite valorar negociaciones previas y conducta posterior, mientras el common law inglés es más textualista y restringe el uso de tratativas previas (parol evidence).",
+      "El common law permite anular contratos por lesión objetiva y el civil law no.",
+      "En el civil law está prohibido usar la buena fe para interpretar contratos."
+    ],
+    "correctIndex": 0,
+    "xpReward": 30,
+    "goldReward": 15,
+    "hpPenalty": 2,
+    "hintMpCost": 15,
+    "hintText": "Compara el art. 1361-1362 CC (común intención y buena fe) con la parol evidence rule inglesa.",
+    "feedback": {
+      "sourceTitle": "Volumen 122 - El derecho suizo versus el inglés en la interpretación (Sam Moss, 2025)",
+      "normOrClause": "Arts. 168 y 1362 CC vs. Interpretación objetiva inglesa",
+      "explanation": "Los sistemas de civil law (como el suizo o peruano) indagan la común intención real incluyendo contexto y conducta posterior, mientras el derecho inglés privilegia el sentido objetivo literal del texto."
+    }
+  },
+  {
+    "id": "ch-p1-07",
+    "type": "micro_reto",
+    "nodeCode": "P1-N3-01",
+    "pillar": "P1_CIVIL",
+    "level": 3,
+    "isTimeBarCritical": false,
+    "prompt": "Según Sergio García Long, si un contrato de construcción contiene una cláusula hardship que obliga a renegociar ante un alza extraordinaria de insumos, pero no regula qué pasa si fracasa la renegociación, ¿qué distingue al hardship de los Principios UNIDROIT frente al art. 1440 del Código Civil peruano?",
+    "options": [
+      "En ambos casos el contrato se resuelve automáticamente sin intervención de tercero.",
+      "Los Principios UNIDROIT (art. 6.2.3) prevén primero el deber de renegociar antes de acudir al tribunal; el art. 1440 CC habilita directamente al juez/árbitro a reajustar la prestación o resolver el contrato.",
+      "El art. 1440 CC solo aplica a contratos gratuitos."
+    ],
+    "correctIndex": 1,
+    "xpReward": 35,
+    "goldReward": 20,
+    "hpPenalty": 3,
+    "hintMpCost": 15,
+    "hintText": "Revisa el mecanismo escalonado del art. 6.2.3 UNIDROIT frente a la acción directa del art. 1440 CC.",
+    "feedback": {
+      "sourceTitle": "Excesiva onerosidad, hardship y cláusula hardship (Sergio García Long, Foro Jurídico N° 20)",
+      "normOrClause": "Art. 1440 CC vs. Art. 6.2.3 Principios UNIDROIT",
+      "explanation": "El modelo UNIDROIT impone una fase previa de renegociación de buena fe y recién ante su fracaso faculta al tribunal a adaptar o terminar el contrato; el art. 1440 CC va directo a la revisión o resolución."
+    }
+  },
+  {
+    "id": "ch-p1-08",
+    "type": "caza_error",
+    "nodeCode": "P1-N2-01",
+    "pillar": "P1_CIVIL",
+    "level": 2,
+    "context": "Detecta el error doctrinal sobre la doctrina de los actos propios en este escrito arbitral:",
+    "clauseText": "La doctrina de los actos propios impide al Comitente reclamar defectos de la obra, porque hace dos años felicitó al Contratista por el avance de la cimentación, aunque los defectos actuales corresponden a la estructura metálica del techo que recién se ejecutó este mes.",
+    "segments": [
+      {
+        "id": "s1",
+        "text": "La doctrina de los actos propios impide al Comitente reclamar defectos de la obra,"
+      },
+      {
+        "id": "s2",
+        "text": "porque hace dos años felicitó al Contratista por el avance de la cimentación,"
+      },
+      {
+        "id": "s3",
+        "text": "aunque los defectos actuales corresponden a la estructura metálica del techo que recién se ejecutó este mes."
+      }
+    ],
+    "flawedSegmentId": "s3",
+    "xpReward": 30,
+    "goldReward": 15,
+    "hpPenalty": 3,
+    "feedback": {
+      "sourceTitle": "La doctrina de los actos propios en el derecho contractual en el Perú (Cecilia O'Neill, 2021)",
+      "normOrClause": "Presupuestos del venire contra factum proprium",
+      "explanation": "Para aplicar los actos propios debe existir identidad jurídica de la relación/objeto sobre el que recae la contradicción. Felicitar por la cimentación no genera confianza legítima de renuncia respecto de defectos posteriores en el techo."
+    }
+  },
+  {
+    "id": "ch-p2-05",
+    "type": "micro_reto",
+    "nodeCode": "P2-N2-01",
+    "pillar": "P2_RESPONSABILIDAD",
+    "level": 2,
+    "isTimeBarCritical": false,
+    "prompt": "En el análisis de causalidad de daños en construcción, ¿qué limitación tiene el criterio del \"but-for test\" (conditio sine qua non) cuando existen múltiples causas paralelas que producen el mismo retraso?",
+    "options": [
+      "El but-for test puede arrojar el resultado absurdo de que ninguna de las dos causas concurrentes causó el retraso, pues eliminando una sola el retraso igual habría ocurrido por la otra.",
+      "El but-for test prohíbe reclamar daño emergente en arbitrajes.",
+      "El but-for test solo sirve para responsabilidad extracontractual por accidentes de tránsito."
+    ],
+    "correctIndex": 0,
+    "xpReward": 30,
+    "goldReward": 15,
+    "hpPenalty": 2,
+    "hintMpCost": 15,
+    "hintText": "En escenarios de concurrencia (dos causas suficientes simultáneas), eliminar mentalmente solo una deja intacto el resultado.",
+    "feedback": {
+      "sourceTitle": "Glosario Avanzado (Causation & But-for test) / SCL Protocol",
+      "normOrClause": "Causalidad adecuada (Art. 1321 CC) vs. But-for test",
+      "explanation": "En demoras concurrentes, el but-for test puro falla porque cada parte diría que \"sin su atraso, la obra igual se habría atrasado por la otra parte\"; por ello se complementa con análisis de ruta crítica y reglas contractuales de concurrencia."
+    }
+  },
+  {
+    "id": "ch-p2-06",
+    "type": "micro_reto",
+    "nodeCode": "P2-N3-01",
+    "pillar": "P2_RESPONSABILIDAD",
+    "level": 3,
+    "isTimeBarCritical": false,
+    "prompt": "Un Contratista sufre la paralización de su obra por culpa del Comitente durante 6 meses, pero decide no desmovilizar ni reasignar sus equipos ociosos pudiendo hacerlo razonablemente en otra obra cercana. ¿Qué principio de responsabilidad civil reduce su indemnización?",
+    "options": [
+      "El deber de mitigación del daño (mitigation of loss) y la concurrencia de culpa del acreedor (art. 1326-1327 CC).",
+      "El principio Kompetenz-Kompetenz.",
+      "La teoría de la imprevisión objetiva."
+    ],
+    "correctIndex": 0,
+    "xpReward": 35,
+    "goldReward": 20,
+    "hpPenalty": 3,
+    "hintMpCost": 15,
+    "hintText": "El perjudicado no puede agravar pasivamente el daño que pudo evitar con diligencia ordinaria (arts. 1326-1327 CC).",
+    "feedback": {
+      "sourceTitle": "Tratado de Obligaciones III / Glosario Avanzado (Mitigation of loss)",
+      "normOrClause": "Arts. 1326 y 1327 del Código Civil peruano",
+      "explanation": "El acreedor tiene la carga de adoptar medidas razonables para mitigar el perjuicio; el daño evitable que no fue mitigado por negligencia del propio Contratista no es resarcible."
+    }
+  },
+  {
+    "id": "ch-p2-07",
+    "type": "micro_reto",
+    "nodeCode": "P2-N3-01",
+    "pillar": "P2_RESPONSABILIDAD",
+    "level": 3,
+    "isTimeBarCritical": false,
+    "prompt": "¿Qué técnica técnica-probatoria es la más persuasiva en arbitrajes de construcción para cuantificar pérdida de productividad (disruption) comparando un tramo afectado con otro similar no afectado del mismo proyecto?",
+    "options": [
+      "La fórmula Eichleay.",
+      "El método Measured Mile (Milla Medida).",
+      "La suma alzada estimada por el Residente."
+    ],
+    "correctIndex": 1,
+    "xpReward": 35,
+    "goldReward": 20,
+    "hpPenalty": 3,
+    "hintMpCost": 15,
+    "hintText": "Eichleay mide gastos generales de oficina central (head office overhead), mientras que la productividad en campo se compara con un tramo base limpio.",
+    "feedback": {
+      "sourceTitle": "Glosario Avanzado (Measured Mile) / Vol. 122 (Yuri Vega Mere)",
+      "normOrClause": "SCL Delay & Disruption Protocol - Measured Mile",
+      "explanation": "El método Measured Mile compara el rendimiento real obtenido en un periodo o frente no impactado (línea base real) contra el rendimiento en el periodo impactado por interferencias o cambios."
+    }
+  },
+  {
+    "id": "ch-p2-08",
+    "type": "caza_error",
+    "nodeCode": "P2-N2-02",
+    "pillar": "P2_RESPONSABILIDAD",
+    "level": 2,
+    "context": "Identifica el error jurídico en esta cláusula sobre Liquidated Damages y culpa:",
+    "clauseText": "Las partes pactan una penalidad moratoria diaria de US$ 10,000 con un tope del 10%, siendo válida dicha penalidad incluso si el retraso fue causado exclusivamente por la demora del propio Comitente en entregar los planos aprobados.",
+    "segments": [
+      {
+        "id": "s1",
+        "text": "Las partes pactan una penalidad moratoria diaria de US$ 10,000 con un tope del 10%,"
+      },
+      {
+        "id": "s2",
+        "text": "siendo válida dicha penalidad incluso si el retraso fue causado exclusivamente por la demora del propio Comitente"
+      },
+      {
+        "id": "s3",
+        "text": "en entregar los planos aprobados."
+      }
+    ],
+    "flawedSegmentId": "s2",
+    "xpReward": 30,
+    "goldReward": 15,
+    "hpPenalty": 3,
+    "feedback": {
+      "sourceTitle": "Volumen 122 (Bailey & Hess) / Tratado de Obligaciones III",
+      "normOrClause": "Prevention Principle / Mora del acreedor (art. 1338 CC)",
+      "explanation": "Bajo el Prevention Principle (y la exigencia de imputabilidad de la mora en el Código Civil), el Comitente no puede cobrar penalidades por un retraso que él mismo causó al impedir el cumplimiento."
+    }
+  },
+  {
+    "id": "ch-p3-05",
+    "type": "micro_reto",
+    "nodeCode": "P3-N3-01",
+    "pillar": "P3_CONSTRUCCION",
+    "level": 3,
+    "isTimeBarCritical": false,
+    "prompt": "En proyectos subterráneos o de túneles, ¿qué función cumple el Geotechnical Baseline Report (GBR o Informe de Línea de Base Geotécnica) según Eugenio Zoppis en el Volumen 122?",
+    "options": [
+      "Es un documento meramente informativo sin valor contractual.",
+      "Fija los parámetros geotécnicos contractuales de referencia para asignar objetivamente el riesgo del suelo: lo que esté dentro de la línea base lo asume el Contratista, y lo que la supere se trata como condición imprevista a cargo del Comitente.",
+      "Transfiere el 100% del riesgo geológico al Contratista bajo cualquier circunstancia."
+    ],
+    "correctIndex": 1,
+    "xpReward": 35,
+    "goldReward": 20,
+    "hpPenalty": 3,
+    "hintMpCost": 15,
+    "hintText": "El GBR convierte la incertidumbre geológica en un umbral contractual medible para evitar disputas sobre condiciones físicas imprevistas.",
+    "feedback": {
+      "sourceTitle": "Volumen 122 - El riesgo de suelo e informes de línea de base geotécnica (Eugenio Zoppis, 2025)",
+      "normOrClause": "GBR + Subcláusula 4.12 FIDIC / Cláusula 60.1(12) NEC",
+      "explanation": "El GBR define contractualmente qué condiciones de suelo son previsibles (riesgo del Contratista) y cuáles exceden la línea base (riesgo del Comitente, dando lugar a EOT y costo)."
+    }
+  },
+  {
+    "id": "ch-p3-06",
+    "type": "micro_reto",
+    "nodeCode": "P3-N3-01",
+    "pillar": "P3_CONSTRUCCION",
+    "level": 3,
+    "isTimeBarCritical": false,
+    "prompt": "¿Qué caracteriza a una \"Constructive Acceleration\" (Aceleración Constructiva) en un proyecto de construcción?",
+    "options": [
+      "El Comitente firma una adenda pagando un bono por terminar antes de la fecha original.",
+      "Existe un retraso excusable con derecho a EOT, el administrador niega o retrasa injustificadamente la prórroga, y el Comitente exige terminar en la fecha original bajo amenaza de penalidades, forzando al Contratista a acelerar.",
+      "El Contratista decide acelerar por su cuenta para compensar su propia ineficiencia."
+    ],
+    "correctIndex": 1,
+    "xpReward": 35,
+    "goldReward": 20,
+    "hpPenalty": 3,
+    "hintMpCost": 15,
+    "hintText": "Es una aceleración de hecho: no hay orden expresa de acelerar, sino presión contractual ante una EOT injustamente denegada.",
+    "feedback": {
+      "sourceTitle": "Glosario Intermedio y Avanzado (Constructive Acceleration)",
+      "normOrClause": "Doctrina internacional de Construction Claims",
+      "explanation": "Cuando concurren derecho a EOT, denegatoria o silencio injustificado del administrador, exigencia de mantener el plazo original y costos reales de aceleración, el Contratista puede reclamar dichos sobrecostos."
+    }
+  },
+  {
+    "id": "ch-p3-07",
+    "type": "micro_reto",
+    "nodeCode": "P3-N3-02",
+    "pillar": "P3_CONSTRUCCION",
+    "level": 3,
+    "isTimeBarCritical": false,
+    "prompt": "En un contrato EPC llave en mano, se pacta la obligación de \"Fitness for Purpose\" (aptitud para el fin previsto). ¿Por qué esta cláusula eleva drásticamente el riesgo del Contratista frente a la obligación ordinaria de diligencia?",
+    "options": [
+      "Porque el Contratista garantiza el resultado funcional de la obra para el propósito acordado, respondiendo incluso si siguió las especificaciones con diligencia técnica estándar (reasonable skill and care).",
+      "Porque exime al Contratista de entregar planos as-built.",
+      "Porque solo obliga a usar materiales importados."
+    ],
+    "correctIndex": 0,
+    "xpReward": 35,
+    "goldReward": 20,
+    "hpPenalty": 3,
+    "hintMpCost": 15,
+    "hintText": "Compara obligación de medios técnicos (diligencia profesional) con garantía absoluta de resultado funcional.",
+    "feedback": {
+      "sourceTitle": "Glosario Avanzado (Fitness for Purpose & Design Liability)",
+      "normOrClause": "Cláusula Fitness for Purpose (ej. FIDIC Silver Book 4.1)",
+      "explanation": "Fitness for Purpose impone una responsabilidad objetiva de resultado respecto a que la obra sirva para el fin previsto, superando el estándar de mera diligencia razonable (que suelen cubrir los seguros de responsabilidad profesional)."
+    }
+  },
+  {
+    "id": "ch-p3-08",
+    "type": "caza_error",
+    "nodeCode": "P3-N2-03",
+    "pillar": "P3_CONSTRUCCION",
+    "level": 2,
+    "context": "Detecta el error en esta descripción del rol del Project Manager en un contrato NEC3/NEC4:",
+    "clauseText": "Bajo el contrato NEC ECC, cuando el Contratista notifica un Evento Compensable bajo la cláusula 61.3 dentro de las 8 semanas, el Project Manager puede rechazarlo libremente sin explicar razones ni evaluar su impacto en los Plazos Clave.",
+    "segments": [
+      {
+        "id": "s1",
+        "text": "Bajo el contrato NEC ECC, cuando el Contratista notifica un Evento Compensable bajo la cláusula 61.3 dentro de las 8 semanas,"
+      },
+      {
+        "id": "s2",
+        "text": "el Project Manager puede rechazarlo libremente sin explicar razones"
+      },
+      {
+        "id": "s3",
+        "text": "ni evaluar su impacto en los Plazos Clave."
+      }
+    ],
+    "flawedSegmentId": "s2",
+    "xpReward": 30,
+    "goldReward": 15,
+    "hpPenalty": 3,
+    "feedback": {
+      "sourceTitle": "Volumen 131 - Contratos NEC para abogados (2025)",
+      "normOrClause": "NEC3/NEC4 Cláusula 61.4 y 10.1 (Espíritu de confianza mutua)",
+      "explanation": "Si el evento fue notificado a tiempo y encuadra en las causales de la cláusula 60.1 (y no es atribuible al Contratista ni de efecto nulo), el Project Manager está obligado a aceptarlo como Evento Compensable y solicitar cotización dentro del plazo contractual (Period for Reply)."
+    }
+  },
+  {
+    "id": "ch-p4-05",
+    "type": "micro_reto",
+    "nodeCode": "P4-N2-01",
+    "pillar": "P4_ARBITRAJE",
+    "level": 2,
+    "isTimeBarCritical": false,
+    "prompt": "En una cláusula escalonada (multi-tiered clause) que exige 30 días de trato directo antes de iniciar el arbitraje, el demandante inicia el arbitraje sin agotar los 30 días. Según Bernardo Cremades (Volumen 122) y la práctica arbitral moderna, ¿cómo suele calificarse este requisito?",
+    "options": [
+      "Como un asunto de admisibilidad (admissibility) que el Tribunal Arbitral decide procesalmente (pudiendo suspender brevemente o continuar si la negociación es fútil), y no como falta de jurisdicción que invalide el laudo.",
+      "Como nulidad absoluta e insubsanable del convenio arbitral.",
+      "Como causal automática de delito de fraude procesal."
+    ],
+    "correctIndex": 0,
+    "xpReward": 30,
+    "goldReward": 15,
+    "hpPenalty": 2,
+    "hintMpCost": 15,
+    "hintText": "Distingue entre Jurisdicción (si existe acuerdo para arbitrar) y Admisibilidad (oportunidad o requisito previo procesal).",
+    "feedback": {
+      "sourceTitle": "Volumen 122 - Cláusulas escalonadas de resolución de conflictos (Bernardo M. Cremades, 2025)",
+      "normOrClause": "Jurisdiction vs. Admissibility",
+      "explanation": "La tendencia arbitral internacional mayoritaria trata las etapas previas de negociación como cuestiones de admisibilidad bajo control del tribunal, evitando que las cláusulas escalonadas se conviertan en armas dilatorias para anular laudos."
+    }
+  },
+  {
+    "id": "ch-p4-06",
+    "type": "micro_reto",
+    "nodeCode": "P4-N3-01",
+    "pillar": "P4_ARBITRAJE",
+    "level": 3,
+    "isTimeBarCritical": false,
+    "prompt": "En un proyecto de construcción, el Comitente demanda al Contratista en arbitraje, y este quiere incorporar al Subcontratista al mismo arbitraje. Según Stavros Brekoulakis y Ahmed El Far (Volumen 122), ¿cuál es el principal obstáculo en arbitrajes multiparte de construcción?",
+    "options": [
+      "La naturaleza consensual del arbitraje: si el subcontrato no tiene un convenio arbitral compatible o cláusula de consolidación/joinder aceptada por todas las partes, no puede forzarse al subcontratista.",
+      "Que la Ley de Arbitraje prohíbe más de dos partes en un proceso.",
+      "Que los subcontratistas no pueden presentar peritajes técnicos."
+    ],
+    "correctIndex": 0,
+    "xpReward": 35,
+    "goldReward": 20,
+    "hpPenalty": 3,
+    "hintMpCost": 15,
+    "hintText": "El arbitraje se funda en el consentimiento; sin cláusulas back-to-back de consolidación/joinder surgen procedimientos paralelos y laudos contradictorios.",
+    "feedback": {
+      "sourceTitle": "Volumen 122 - Subcontratos y arbitraje multiparte en conflictos de construcción (Brekoulakis & El Far, 2025)",
+      "normOrClause": "Consensualidad arbitral, Joinder y Consolidación",
+      "explanation": "Sin consentimiento expreso o cláusulas coordinadas (back-to-back arbitration clauses), el principio de relatividad contractual impide unir automáticamente al subcontratista, generando riesgo de decisiones contradictorias."
+    }
+  },
+  {
+    "id": "ch-p4-07",
+    "type": "micro_reto",
+    "nodeCode": "P4-N3-01",
+    "pillar": "P4_ARBITRAJE",
+    "level": 3,
+    "isTimeBarCritical": false,
+    "prompt": "En un arbitraje de infraestructura bajo las Reglas de la IBA sobre Práctica de Prueba, una parte solicita la exhibición (Document Production) de \"todos los correos de la obra desde 2022 hasta hoy\". ¿Por qué debe rechazarse?",
+    "options": [
+      "Porque bajo el art. 3.3 de las Reglas IBA, la solicitud debe identificar una categoría estrecha y específica de documentos relevantes y materiales, prohibiéndose las \"fishing expeditions\".",
+      "Porque las Reglas IBA prohíben presentar correos electrónicos como prueba.",
+      "Porque solo los jueces penales pueden pedir correos."
+    ],
+    "correctIndex": 0,
+    "xpReward": 35,
+    "goldReward": 20,
+    "hpPenalty": 3,
+    "hintMpCost": 15,
+    "hintText": "Recuerda los requisitos del Redfern Schedule bajo el artículo 3.3 de las Reglas IBA.",
+    "feedback": {
+      "sourceTitle": "Tratado de Arbitraje - Tomo II / Reglas IBA sobre Práctica de Prueba (Art. 3.3)",
+      "normOrClause": "Art. 3.3 Reglas IBA (Narrow and specific category)",
+      "explanation": "Las Reglas IBA exigen describir categorías estrechas y específicas de documentos, justificar su relevancia y materialidad para el caso y evitar solicitudes genéricas o de pesca documental."
+    }
+  },
+  {
+    "id": "ch-p4-08",
+    "type": "caza_error",
+    "nodeCode": "P4-N1-01",
+    "pillar": "P4_ARBITRAJE",
+    "level": 2,
+    "context": "Detecta la patología grave en esta cláusula arbitral redactada para un contrato de obra:",
+    "clauseText": "Toda controversia derivada de este contrato se resolverá mediante arbitraje de derecho ante la Cámara de Comercio de Lima, o ante el Poder Judicial de Lima a elección de cualquiera de las partes.",
+    "segments": [
+      {
+        "id": "s1",
+        "text": "Toda controversia derivada de este contrato se resolverá mediante arbitraje de derecho ante la Cámara de Comercio de Lima,"
+      },
+      {
+        "id": "s2",
+        "text": "o ante el Poder Judicial de Lima a elección de cualquiera de las partes."
+      }
+    ],
+    "flawedSegmentId": "s2",
+    "xpReward": 25,
+    "goldReward": 12,
+    "hpPenalty": 3,
+    "feedback": {
+      "sourceTitle": "Glosario Base & Avanzado (Cláusula Arbitral Patológica)",
+      "normOrClause": "Art. 13 del D.L. 1071 (Renuncia a la jurisdicción ordinaria)",
+      "explanation": "Es una cláusula patológica clásica por contradicción de foro: someterse simultáneamente al arbitraje y al Poder Judicial \"a elección de cualquiera\" destruye la exclusividad del arbitraje y genera litigios previos de competencia."
+    }
+  }
+]

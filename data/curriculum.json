@@ -1,0 +1,191 @@
+[
+  {
+    "code": "P1-N1-01",
+    "pillar": "P1_CIVIL",
+    "level": 1,
+    "title": "Acto Jurídico y Representación",
+    "keyTopics": ["Manifestación de voluntad en cuaderno de obra", "Representación y exceso de facultades", "Nulidad e ineficacia de adendas"],
+    "prerequisites": [],
+    "sources": ["Acto Jurídico (Castillo Freyre & Molina, 2026)"]
+  },
+  {
+    "code": "P1-N1-02",
+    "pillar": "P1_CIVIL",
+    "level": 1,
+    "title": "Teoría General del Contrato",
+    "keyTopics": ["Perfeccionamiento y fuerza obligatoria", "Locación de servicios vs. contrato de obra", "Subcontratación back-to-back"],
+    "prerequisites": ["P1-N1-01"],
+    "sources": ["Código Civil Peruano", "Glosario Base de Construcción"]
+  },
+  {
+    "code": "P1-N2-01",
+    "pillar": "P1_CIVIL",
+    "level": 2,
+    "title": "Interpretación, Buena Fe y Actos Propios",
+    "keyTopics": ["Prelación documental", "Buena fe objetiva", "Venire contra factum proprium y estoppel", "Renuncia tácita a time bars"],
+    "prerequisites": ["P1-N1-02"],
+    "sources": ["Tesis sobre los actos propios (Cecilia O'Neill, 2021)", "Volumen 122 (Sam Moss, Sergio García Long)"]
+  },
+  {
+    "code": "P1-N2-02",
+    "pillar": "P1_CIVIL",
+    "level": 2,
+    "title": "Prescripción y Caducidad",
+    "keyTopics": ["Distinción entre prescripción y caducidad", "Caducidad de pleno derecho", "Cómputo de plazos fatales (30 días hábiles LCE)"],
+    "prerequisites": ["P1-N1-02"],
+    "sources": ["Prescripción y caducidad (Castillo Freyre, 2026)"]
+  },
+  {
+    "code": "P1-N3-01",
+    "pillar": "P1_CIVIL",
+    "level": 3,
+    "title": "Excesiva Onerosidad, Hardship y Rebus Sic Stantibus",
+    "keyTopics": ["Art. 1440 CC peruano", "Hardship en Principios UNIDROIT", "Cláusulas hardship en contratos internacionales"],
+    "prerequisites": ["P1-N2-01", "P1-N2-02"],
+    "sources": ["Excesiva onerosidad, hardship y cláusula hardship (Sergio García Long)", "Volumen 122 (Tomasz Darowski)"]
+  },
+  {
+    "code": "P2-N1-01",
+    "pillar": "P2_RESPONSABILIDAD",
+    "level": 1,
+    "title": "Inejecución de Obligaciones y Atribución",
+    "keyTopics": ["Responsabilidad contractual vs. extracontractual", "Culpa leve, culpa inexcusable y dolo", "Antijuridicidad"],
+    "prerequisites": [],
+    "sources": ["Tratado de Derecho de las Obligaciones - Tomo III (Castillo Freyre & Osterling, 2026)"]
+  },
+  {
+    "code": "P2-N2-01",
+    "pillar": "P2_RESPONSABILIDAD",
+    "level": 2,
+    "title": "Caso Fortuito, Fuerza Mayor y Causalidad",
+    "keyTopics": ["Eventos extraordinarios, imprevisibles e irresistibles", "Lluvias, huelgas y permisos", "But-for test y nexo causal"],
+    "prerequisites": ["P2-N1-01"],
+    "sources": ["Tratado de Derecho de las Obligaciones - Tomo III", "Glosario Avanzado"]
+  },
+  {
+    "code": "P2-N2-02",
+    "pillar": "P2_RESPONSABILIDAD",
+    "level": 2,
+    "title": "Mora, Cláusula Penal y Art. 1346 CC",
+    "keyTopics": ["Constitución en mora", "Liquidated damages vs. penalidad moratoria", "Reducción de penalidad manifiestamente excesiva"],
+    "prerequisites": ["P2-N1-01"],
+    "sources": ["Tratado de Derecho de las Obligaciones - Tomo III", "Volumen 122 (Bailey & Hess)"]
+  },
+  {
+    "code": "P2-N3-01",
+    "pillar": "P2_RESPONSABILIDAD",
+    "level": 3,
+    "title": "Daños en Obra: Prolongación, Disrupción y Lucro Cesante",
+    "keyTopics": ["Daño emergente y lucro cesante", "Prolongation vs. disruption", "Head office overhead y deber de mitigación"],
+    "prerequisites": ["P2-N2-01", "P2-N2-02"],
+    "sources": ["Volumen 122 (Yuri Vega Mere)", "Glosario Avanzado"]
+  },
+  {
+    "code": "P3-N1-01",
+    "pillar": "P3_CONSTRUCCION",
+    "level": 1,
+    "title": "Contrato de Obra y Estructura Documental",
+    "keyTopics": ["Suma alzada, precios unitarios, EPC/EPCM", "Bases, planos, especificaciones y programa", "Orden de prelación"],
+    "prerequisites": ["P1-N1-02"],
+    "sources": ["Índice Nivel 1", "Glosario Base de Construcción"]
+  },
+  {
+    "code": "P3-N1-02",
+    "pillar": "P3_CONSTRUCCION",
+    "level": 1,
+    "title": "Asignación de Riesgos y Contratación Pública",
+    "keyTopics": ["Riesgos de diseño, plazo, costo e interferencias", "Adicionales y ampliaciones en LCE", "Rol de la supervisión y expediente técnico"],
+    "prerequisites": ["P3-N1-01"],
+    "sources": ["Índice Nivel 1.3-1.4", "Volumen 122 (Christopher Seppälä)"]
+  },
+  {
+    "code": "P3-N2-01",
+    "pillar": "P3_CONSTRUCCION",
+    "level": 2,
+    "title": "Administración Contractual, Notices y Time Bars",
+    "keyTopics": ["Entitlement y condition precedent", "Time bars", "Contemporary records", "Valorizaciones y liquidación final"],
+    "prerequisites": ["P3-N1-02", "P1-N2-01", "P1-N2-02"],
+    "sources": ["Glosario Intermedio", "Índice Nivel 2.1"]
+  },
+  {
+    "code": "P3-N2-02",
+    "pillar": "P3_CONSTRUCCION",
+    "level": 2,
+    "title": "Variaciones, EOT y Análisis de Retrasos",
+    "keyTopics": ["Change orders", "Ruta crítica y float", "Concurrent delay", "Time Impact Analysis y Windows Analysis"],
+    "prerequisites": ["P3-N1-02", "P2-N2-01", "P2-N2-02"],
+    "sources": ["Índice Nivel 2.2-2.4", "SCL Delay & Disruption Protocol"]
+  },
+  {
+    "code": "P3-N2-03",
+    "pillar": "P3_CONSTRUCCION",
+    "level": 2,
+    "title": "Contratos Estándar: FIDIC y NEC3/NEC4",
+    "keyTopics": ["Early Warnings y Compensation Events (NEC)", "Rol del Project Manager vs. Engineer (FIDIC)", "Fair determination"],
+    "prerequisites": ["P3-N2-01"],
+    "sources": ["Volumen 131 - Contratos NEC para abogados (2025)", "Volumen 126 (2026)"]
+  },
+  {
+    "code": "P3-N3-01",
+    "pillar": "P3_CONSTRUCCION",
+    "level": 3,
+    "title": "Global Claims, Disrupción y Riesgo Geotécnico",
+    "keyTopics": ["Reclamos globales (Global Claims)", "Measured mile", "Constructive acceleration", "Línea de base geotécnica (GBR)"],
+    "prerequisites": ["P3-N2-02"],
+    "sources": ["Volumen 122 (Sharon Grados, Eugenio Zoppis, Yuri Vega Mere)"]
+  },
+  {
+    "code": "P3-N3-02",
+    "pillar": "P3_CONSTRUCCION",
+    "level": 3,
+    "title": "Redacción Avanzada y Back-to-Back",
+    "keyTopics": ["Cláusulas pay-when-paid / pay-if-paid", "Fitness for purpose y design liability", "Topes de LDs y terminación"],
+    "prerequisites": ["P3-N2-03"],
+    "sources": ["Índice Nivel 3.5", "Glosario Avanzado"]
+  },
+  {
+    "code": "P4-N1-01",
+    "pillar": "P4_ARBITRAJE",
+    "level": 1,
+    "title": "Convenio Arbitral y Patologías",
+    "keyTopics": ["Validez y separabilidad del convenio", "Kompetenz-Kompetenz", "Arbitrabilidad en obra pública y privada (D.L. 1071)"],
+    "prerequisites": [],
+    "sources": ["D.L. 1071 Ley de Arbitraje", "Glosario Base"]
+  },
+  {
+    "code": "P4-N2-01",
+    "pillar": "P4_ARBITRAJE",
+    "level": 2,
+    "title": "Cláusulas Escalonadas y Dispute Boards",
+    "keyTopics": ["Amicable settlement", "JRD/DAB/DAAB y dispute crystallisation", "Notice of Dissatisfaction", "Jurisdicción vs. admisibilidad"],
+    "prerequisites": ["P4-N1-01", "P3-N2-03"],
+    "sources": ["Volumen 126 (2026)", "Volumen 122 (Bernardo Cremades)"]
+  },
+  {
+    "code": "P4-N2-02",
+    "pillar": "P4_ARBITRAJE",
+    "level": 2,
+    "title": "Medidas Cautelares y Árbitro de Emergencia",
+    "keyTopics": ["Freno a ejecución indebida de cartas fianza", "Peligro en la demora y verosimilitud", "Contracautela"],
+    "prerequisites": ["P4-N1-01"],
+    "sources": ["Tratado de Arbitraje - Tomo II (Castillo Freyre, 2026)"]
+  },
+  {
+    "code": "P4-N3-01",
+    "pillar": "P4_ARBITRAJE",
+    "level": 3,
+    "title": "Arbitraje Multiparte, Peritaje Técnico y Reglas IBA",
+    "keyTopics": ["Extensión a subcontratistas y consolidación", "Reglas IBA sobre prueba", "Contrainterrogatorio de peritos de plazo/quantum"],
+    "prerequisites": ["P4-N2-01", "P2-N3-01"],
+    "sources": ["Volumen 122 (Brekoulakis & El Far)", "Tratado de Arbitraje - Tomo II"]
+  },
+  {
+    "code": "P4-N3-02",
+    "pillar": "P4_ARBITRAJE",
+    "level": 3,
+    "title": "Laudo Arbitral y Defensa contra Anulación",
+    "keyTopics": ["Motivación del laudo", "Error de fondo vs. indebida motivación", "Causales taxativas de anulación y ejecución"],
+    "prerequisites": ["P4-N2-02"],
+    "sources": ["Volumen 127 - Remedios que sí curan (2026)"]
+  }
+]

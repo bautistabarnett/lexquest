@@ -1,0 +1,244 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lexquest.local/schemas/retos.schema.json",
+  "title": "LexQuest Data Schema",
+  "description": "Esquema de datos para el sistema de gamificación jurídica estilo Habitica (perfil RPG, nodos curriculares, retos, expedientes ramificados y Boss Quests).",
+  "type": "object",
+  "properties": {
+    "player": { "$ref": "#/$defs/PlayerProfile" },
+    "curriculum": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/CurriculumNode" }
+    },
+    "challenges": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          { "$ref": "#/$defs/MicroReto" },
+          { "$ref": "#/$defs/CazaError" },
+          { "$ref": "#/$defs/ExpedienteQuest" },
+          { "$ref": "#/$defs/BossQuest" }
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "PillarId": {
+      "type": "string",
+      "enum": ["P1_CIVIL", "P2_RESPONSABILIDAD", "P3_CONSTRUCCION", "P4_ARBITRAJE"]
+    },
+    "DifficultyLevel": {
+      "type": "integer",
+      "enum": [1, 2, 3],
+      "description": "1: Fundamentos, 2: Operación y Reclamos, 3: Dominio Experto"
+    },
+    "LegalClass": {
+      "type": "string",
+      "enum": ["NONE", "CIVILISTA", "ESTRATEGA_DANOS", "CONTRACT_MANAGER", "ARBITRALISTA"]
+    },
+    "PlayerProfile": {
+      "type": "object",
+      "required": ["id", "name", "level", "xp", "hp", "maxHp", "mp", "maxMp", "gold", "legalClass", "pillarXp", "streakDays"],
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "level": { "type": "integer", "minimum": 1 },
+        "xp": { "type": "integer", "minimum": 0 },
+        "hp": { "type": "integer", "minimum": 0, "maximum": 50 },
+        "maxHp": { "type": "integer", "const": 50 },
+        "mp": { "type": "integer", "minimum": 0 },
+        "maxMp": { "type": "integer", "minimum": 30 },
+        "gold": { "type": "integer", "minimum": 0 },
+        "legalClass": { "$ref": "#/$defs/LegalClass" },
+        "streakDays": { "type": "integer", "minimum": 0 },
+        "pillarXp": {
+          "type": "object",
+          "required": ["P1_CIVIL", "P2_RESPONSABILIDAD", "P3_CONSTRUCCION", "P4_ARBITRAJE"],
+          "properties": {
+            "P1_CIVIL": { "type": "integer", "minimum": 0 },
+            "P2_RESPONSABILIDAD": { "type": "integer", "minimum": 0 },
+            "P3_CONSTRUCCION": { "type": "integer", "minimum": 0 },
+            "P4_ARBITRAJE": { "type": "integer", "minimum": 0 }
+          }
+        },
+        "habits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "title", "positive", "negative", "score"],
+            "properties": {
+              "id": { "type": "string" },
+              "title": { "type": "string" },
+              "positive": { "type": "boolean" },
+              "negative": { "type": "boolean" },
+              "score": { "type": "number" },
+              "pillar": { "$ref": "#/$defs/PillarId" }
+            }
+          }
+        },
+        "dailies": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "title", "completedToday"],
+            "properties": {
+              "id": { "type": "string" },
+              "title": { "type": "string" },
+              "completedToday": { "type": "boolean" },
+              "streak": { "type": "integer", "minimum": 0 }
+            }
+          }
+        },
+        "srsProgress": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": ["intervalDays", "easeFactor", "repetitions", "nextReviewIso"],
+            "properties": {
+              "intervalDays": { "type": "integer", "minimum": 1 },
+              "easeFactor": { "type": "number", "minimum": 1.3 },
+              "repetitions": { "type": "integer", "minimum": 0 },
+              "nextReviewIso": { "type": "string", "format": "date-time" }
+            }
+          }
+        }
+      }
+    },
+    "CurriculumNode": {
+      "type": "object",
+      "required": ["code", "pillar", "level", "title", "prerequisites", "sources"],
+      "properties": {
+        "code": { "type": "string", "pattern": "^P[1-4]-N[1-3]-[0-9]{2}$" },
+        "pillar": { "$ref": "#/$defs/PillarId" },
+        "level": { "$ref": "#/$defs/DifficultyLevel" },
+        "title": { "type": "string" },
+        "keyTopics": { "type": "array", "items": { "type": "string" } },
+        "prerequisites": { "type": "array", "items": { "type": "string" } },
+        "sources": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "Citation": {
+      "type": "object",
+      "required": ["sourceTitle", "explanation"],
+      "properties": {
+        "sourceTitle": { "type": "string" },
+        "normOrClause": { "type": "string" },
+        "explanation": { "type": "string" }
+      }
+    },
+    "MicroReto": {
+      "type": "object",
+      "required": ["id", "type", "nodeCode", "pillar", "level", "prompt", "options", "correctIndex", "xpReward", "goldReward", "hpPenalty", "feedback"],
+      "properties": {
+        "id": { "type": "string" },
+        "type": { "const": "micro_reto" },
+        "nodeCode": { "type": "string" },
+        "pillar": { "$ref": "#/$defs/PillarId" },
+        "level": { "$ref": "#/$defs/DifficultyLevel" },
+        "isTimeBarCritical": { "type": "boolean", "default": false },
+        "prompt": { "type": "string" },
+        "options": { "type": "array", "minItems": 3, "maxItems": 4, "items": { "type": "string" } },
+        "correctIndex": { "type": "integer", "minimum": 0 },
+        "xpReward": { "type": "integer", "minimum": 5 },
+        "goldReward": { "type": "integer", "minimum": 2 },
+        "hpPenalty": { "type": "integer", "minimum": 1 },
+        "hintMpCost": { "type": "integer", "default": 15 },
+        "hintText": { "type": "string" },
+        "feedback": { "$ref": "#/$defs/Citation" }
+      }
+    },
+    "CazaError": {
+      "type": "object",
+      "required": ["id", "type", "nodeCode", "pillar", "level", "clauseText", "segments", "flawedSegmentId", "xpReward", "goldReward", "hpPenalty", "feedback"],
+      "properties": {
+        "id": { "type": "string" },
+        "type": { "const": "caza_error" },
+        "nodeCode": { "type": "string" },
+        "pillar": { "$ref": "#/$defs/PillarId" },
+        "level": { "$ref": "#/$defs/DifficultyLevel" },
+        "context": { "type": "string" },
+        "clauseText": { "type": "string" },
+        "segments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "text"],
+            "properties": {
+              "id": { "type": "string" },
+              "text": { "type": "string" }
+            }
+          }
+        },
+        "flawedSegmentId": { "type": "string" },
+        "xpReward": { "type": "integer", "minimum": 15 },
+        "goldReward": { "type": "integer", "minimum": 5 },
+        "hpPenalty": { "type": "integer", "minimum": 2 },
+        "feedback": { "$ref": "#/$defs/Citation" }
+      }
+    },
+    "QuestDecision": {
+      "type": "object",
+      "required": ["id", "label", "isOptimal", "bossDamage", "playerDamage", "outcomeText", "nextStageId"],
+      "properties": {
+        "id": { "type": "string" },
+        "label": { "type": "string" },
+        "isOptimal": { "type": "boolean" },
+        "bossDamage": { "type": "integer", "minimum": 0 },
+        "playerDamage": { "type": "integer", "minimum": 0 },
+        "outcomeText": { "type": "string" },
+        "nextStageId": { "type": ["string", "null"] }
+      }
+    },
+    "QuestStage": {
+      "type": "object",
+      "required": ["stageId", "narrative", "decisions"],
+      "properties": {
+        "stageId": { "type": "string" },
+        "narrative": { "type": "string" },
+        "decisions": {
+          "type": "array",
+          "minItems": 2,
+          "items": { "$ref": "#/$defs/QuestDecision" }
+        }
+      }
+    },
+    "ExpedienteQuest": {
+      "type": "object",
+      "required": ["id", "type", "nodeCode", "pillar", "level", "title", "stages", "xpReward", "goldReward"],
+      "properties": {
+        "id": { "type": "string" },
+        "type": { "const": "expediente" },
+        "nodeCode": { "type": "string" },
+        "pillar": { "$ref": "#/$defs/PillarId" },
+        "level": { "$ref": "#/$defs/DifficultyLevel" },
+        "title": { "type": "string" },
+        "stages": { "type": "array", "items": { "$ref": "#/$defs/QuestStage" } },
+        "xpReward": { "type": "integer", "minimum": 50 },
+        "goldReward": { "type": "integer", "minimum": 20 },
+        "sources": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "BossQuest": {
+      "type": "object",
+      "required": ["id", "type", "title", "pillarsInvolved", "level", "bossName", "bossMaxHp", "stages", "xpReward", "goldReward", "badgeReward"],
+      "properties": {
+        "id": { "type": "string" },
+        "type": { "const": "boss_quest" },
+        "title": { "type": "string" },
+        "pillarsInvolved": {
+          "type": "array",
+          "minItems": 2,
+          "items": { "$ref": "#/$defs/PillarId" }
+        },
+        "level": { "$ref": "#/$defs/DifficultyLevel" },
+        "bossName": { "type": "string" },
+        "bossMaxHp": { "type": "integer", "minimum": 100 },
+        "stages": { "type": "array", "items": { "$ref": "#/$defs/QuestStage" } },
+        "xpReward": { "type": "integer", "minimum": 150 },
+        "goldReward": { "type": "integer", "minimum": 80 },
+        "badgeReward": { "type": "string" },
+        "sources": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

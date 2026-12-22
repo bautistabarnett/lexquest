@@ -1,0 +1,609 @@
+[
+  {
+    "id": "exp-01",
+    "type": "expediente",
+    "nodeCode": "P2-N2-01",
+    "pillar": "P2_RESPONSABILIDAD",
+    "level": 2,
+    "title": "Expediente: Lluvias Extraordinarias y Actos Propios en Obra",
+    "xpReward": 80,
+    "goldReward": 35,
+    "sources": [
+      "Tratado de Derecho de las Obligaciones - Tomo III (Castillo Freyre & Osterling, 2026)",
+      "La doctrina de los actos propios (Cecilia O'Neill, 2021)",
+      "Volumen 131 - Contratos NEC para abogados (2025)"
+    ],
+    "stages": [
+      {
+        "stageId": "st-1",
+        "narrative": "Etapa 1/3: En una obra hidroeléctrica bajo contrato NEC3 Opción A, el SENAMHI reporta precipitaciones 300% por encima del promedio histórico de los últimos 20 años, inundando la plataforma de cimentación. ¿Cuál es tu primera acción como Contract Manager?",
+        "decisions": [
+          {
+            "id": "d1a",
+            "label": "Emitir de inmediato una Alerta Temprana (Early Warning) y registrar datos pluviométricos contemporáneos (contemporary records).",
+            "isOptimal": true,
+            "bossDamage": 0,
+            "playerDamage": 0,
+            "outcomeText": "Decisión impecable. Preservaste el registro contemporáneo para acreditar los requisitos del art. 1315 CC y cumpliste el deber colaborativo de NEC.",
+            "nextStageId": "st-2"
+          },
+          {
+            "id": "d1b",
+            "label": "Esperar 3 semanas a que baje el nivel del agua para calcular el daño total y recién informar al Project Manager.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 5,
+            "outcomeText": "Perdiste -5 HP. La omisión de Alerta Temprana reducirá la valoración del Evento Compensable bajo NEC (cláusula 61.5/63.7) y debilita tu prueba contemporánea.",
+            "nextStageId": "st-2"
+          }
+        ]
+      },
+      {
+        "stageId": "st-2",
+        "narrative": "Etapa 2/3: El Project Manager te responde por correo aceptando reprogramar los hitos intermedios por las lluvias, y durante 2 meses aprueba valorizaciones bajo el nuevo cronograma. Luego, el Comitente cambia de gerente y desconoce la reprogramación alegando que faltó adenda formal. ¿Cómo respondes?",
+        "decisions": [
+          {
+            "id": "d2a",
+            "label": "Invocar la doctrina de los actos propios (venire contra factum proprium) y la confianza legítima generada por 2 meses de ejecución pacífica.",
+            "isOptimal": true,
+            "bossDamage": 0,
+            "playerDamage": 0,
+            "outcomeText": "¡Excelente defensa! Con base en la buena fe objetiva (art. 1362 CC y tesis de O'Neill), la conducta previa vinculante impide al Comitente contradecirse.",
+            "nextStageId": "st-3"
+          },
+          {
+            "id": "d2b",
+            "label": "Aceptar que sin adenda con firma legalizada todo lo actuado es nulo y asumir los costos.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 6,
+            "outcomeText": "Perdiste -6 HP. Renunciaste a una defensa sólida basada en actos propios y modificación tácita/buena fe contractual.",
+            "nextStageId": "st-3"
+          }
+        ]
+      },
+      {
+        "stageId": "st-3",
+        "narrative": "Etapa 3/3: Para sustentar la exoneración de responsabilidad por caso fortuito/fuerza mayor (art. 1315 CC), ¿qué paquete probatorio presentas en tu Fully Detailed Claim?",
+        "decisions": [
+          {
+            "id": "d3a",
+            "label": "Series históricas del SENAMHI (extraordinariedad), afectación directa de la ruta crítica (nexo causal) y medidas de mitigación adoptadas.",
+            "isOptimal": true,
+            "bossDamage": 0,
+            "playerDamage": 0,
+            "outcomeText": "¡Expediente ganado! Cumpliste los estándares del Tratado de Obligaciones III y el análisis forense de retrasos.",
+            "nextStageId": null
+          },
+          {
+            "id": "d3b",
+            "label": "Solo fotografías del agua empozada y una declaración jurada del Residente.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 5,
+            "outcomeText": "Perdiste -5 HP. Sin datos históricos ni análisis de ruta crítica, el nexo causal y la extraordinariedad quedan sin sustento técnico.",
+            "nextStageId": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boss-01",
+    "type": "boss_quest",
+    "title": "Boss Quest: El Time-Bar y la Carta Fianza en Peligro",
+    "pillarsInvolved": [
+      "P1_CIVIL",
+      "P2_RESPONSABILIDAD",
+      "P3_CONSTRUCCION",
+      "P4_ARBITRAJE"
+    ],
+    "level": 2,
+    "bossName": "El Comitente Implacable",
+    "bossMaxHp": 120,
+    "xpReward": 220,
+    "goldReward": 120,
+    "badgeReward": "Guardián del Time-Bar y las Fianzas",
+    "sources": [
+      "Prescripción y caducidad (Castillo Freyre, 2026)",
+      "Tratado de Derecho de las Obligaciones - Tomo III",
+      "Volumen 126 (JRD/DABs y FIDIC, 2026)",
+      "Tratado de Arbitraje - Tomo II (Castillo Freyre, 2026)",
+      "Volumen 122 (Sharon Grados - Global Claims)"
+    ],
+    "stages": [
+      {
+        "stageId": "b1",
+        "narrative": "Asalto 1/4 [Construcción & Civil]: El Comitente entrega tarde el terreno liberado, afectando la ruta crítica bajo un contrato FIDIC. Han pasado 21 días desde que conociste el evento y el plazo contractual de notificación (Subcláusula 20.1/20.2) es de 28 días. ¿Qué haces?",
+        "decisions": [
+          {
+            "id": "b1a",
+            "label": "Notificar formalmente el Notice of Claim hoy mismo (día 21) cumpliendo la forma pactada para evitar el time-bar.",
+            "isOptimal": true,
+            "bossDamage": 30,
+            "playerDamage": 0,
+            "outcomeText": "¡Golpe crítico (-30 HP al Jefe)! Salvaste el entitlement antes del vencimiento de la condition precedent.",
+            "nextStageId": "b2"
+          },
+          {
+            "id": "b1b",
+            "label": "Esperar al día 35 para tener la cuantificación exacta de costos antes de notificar.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 15,
+            "outcomeText": "¡Contraataque fatal (-15 HP)! El Jefe invoca el time-bar y caducidad contractual por notificación extemporánea.",
+            "nextStageId": "b2"
+          }
+        ]
+      },
+      {
+        "stageId": "b2",
+        "narrative": "Asalto 2/4 [Responsabilidad Civil]: Pese a la demora en la entrega del terreno, el Comitente te imputa 10 días de atraso en un hito secundario y pretende cobrar el 100% de la penalidad máxima del contrato (S/ 4.5M). ¿Cómo estructuras tu defensa?",
+        "decisions": [
+          {
+            "id": "b2a",
+            "label": "Acreditar causalidad/concurrencia (Prevention Principle) y solicitar subsidiariamente la reducción equitativa de la penalidad (art. 1346 CC).",
+            "isOptimal": true,
+            "bossDamage": 30,
+            "playerDamage": 0,
+            "outcomeText": "¡Impacto directo (-30 HP al Jefe)! Desarmaste la penalidad abusiva combinando Prevention Principle y el art. 1346 CC.",
+            "nextStageId": "b3"
+          },
+          {
+            "id": "b2b",
+            "label": "Presentar un Global Claim genérico pidiendo S/ 10M sin desagregar causas ni refutar la penalidad.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 12,
+            "outcomeText": "¡Contraataque (-12 HP)! El Jefe destruye tu Global Claim por falta de nexo causal individualizado (Vol. 122, S. Grados).",
+            "nextStageId": "b3"
+          }
+        ]
+      },
+      {
+        "stageId": "b3",
+        "narrative": "Asalto 3/4 [Arbitraje - Emergencia]: El Comitente amenaza con resolver el contrato y ejecutar mañana la Carta Fianza de Fiel Cumplimiento por S/ 6M, antes de que se instale el Tribunal Arbitral. ¿Qué medida ejecutas?",
+        "decisions": [
+          {
+            "id": "b3a",
+            "label": "Activar un Árbitro de Emergencia (o tutela cautelar previa art. 47 D.L. 1071) acreditando verosimilitud, peligro en la demora y contracautela.",
+            "isOptimal": true,
+            "bossDamage": 30,
+            "playerDamage": 0,
+            "outcomeText": "¡Bloqueo magistral (-30 HP al Jefe)! Obtuviste la medida cautelar suspendiendo la ejecución indebida de la carta fianza.",
+            "nextStageId": "b4"
+          },
+          {
+            "id": "b3b",
+            "label": "Enviar una carta simple al banco pidiéndole que no pague porque hay un arbitraje en camino.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 15,
+            "outcomeText": "¡Contraataque (-15 HP)! La carta fianza es solidaria, irrevocable y de realización automática; sin orden cautelar el banco debe honrarla.",
+            "nextStageId": "b4"
+          }
+        ]
+      },
+      {
+        "stageId": "b4",
+        "narrative": "Asalto Final 4/4 [Arbitraje - Laudo]: Ganas el arbitraje con un laudo motivado sobre análisis de ruta crítica (Time Impact Analysis). El Comitente interpone recurso de anulación ante la Corte Superior alegando 'indebida motivación' porque discrepa del peritaje. ¿Cómo blindas el laudo?",
+        "decisions": [
+          {
+            "id": "b4a",
+            "label": "Demostrar que el tribunal sí motivó su decisión y que la Corte Superior tiene prohibido revisar el fondo o la valoración probatoria (art. 62.2 D.L. 1071).",
+            "isOptimal": true,
+            "bossDamage": 30,
+            "playerDamage": 0,
+            "outcomeText": "¡VICTORIA TOTAL (-30 HP al Jefe -> 0 HP)! La Corte rechaza la anulación siguiendo los criterios de 'Remedios que sí curan' (Vol. 127).",
+            "nextStageId": null
+          },
+          {
+            "id": "b4b",
+            "label": "Pedir a la Corte Superior que vuelva a actuar la pericia de cronograma para confirmar que el laudo tiene razón.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 12,
+            "outcomeText": "¡Error procesal (-12 HP)! Reabrir el debate probatorio ante el Poder Judicial contradice la naturaleza del recurso de anulación.",
+            "nextStageId": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exp-02",
+    "type": "expediente",
+    "nodeCode": "P4-N2-01",
+    "pillar": "P4_ARBITRAJE",
+    "level": 2,
+    "title": "Expediente: Discrepancia en Campo y Activación del DAAB",
+    "xpReward": 90,
+    "goldReward": 40,
+    "sources": [
+      "Volumen 126 (JRD/DABs y FIDIC, 2026)",
+      "Glosario Intermedio y Avanzado"
+    ],
+    "stages": [
+      {
+        "stageId": "e2-1",
+        "narrative": "Etapa 1/3: El Ingeniero (FIDIC) rechaza tu variación de cimentación por S/ 1.8M mediante una Fair Determination negativa. El Comitente sostiene que aún no puedes acudir al DAAB porque no ha habido \"dispute crystallisation\". ¿Qué verificas?",
+        "decisions": [
+          {
+            "id": "e2-d1a",
+            "label": "Acreditar que existe una reclamación formal rechazada expresamente (o vencido el plazo de determinación), configurando una disputa madura lista para someterse al DAAB.",
+            "isOptimal": true,
+            "bossDamage": 0,
+            "playerDamage": 0,
+            "outcomeText": "Correcto. La negativa expresa del Ingeniero o el desacuerdo formal tras la determinación cristaliza la disputa.",
+            "nextStageId": "e2-2"
+          },
+          {
+            "id": "e2-d1b",
+            "label": "Esperar hasta la liquidación final dentro de 18 meses para evitar incomodar a la Supervisión.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 6,
+            "outcomeText": "Perdiste -6 HP. Dejar pasar los plazos de referencia al DAAB bajo FIDIC 2017 puede activar time-bars irreversibles.",
+            "nextStageId": "e2-2"
+          }
+        ]
+      },
+      {
+        "stageId": "e2-2",
+        "narrative": "Etapa 2/3: El DAAB emite su decisión ordenando al Comitente pagarte S/ 1.4M dentro de los 28 días. El Comitente presenta oportunamente un Notice of Dissatisfaction (NoD), pero se niega a pagar alegando que el NoD suspende la obligación de pago. ¿Es correcto?",
+        "decisions": [
+          {
+            "id": "e2-d2a",
+            "label": "Falso. La decisión del DAAB es inmediatamente vinculante (binding) y debe cumplirse de inmediato mientras no sea revisada en acuerdo o arbitraje, aun con NoD.",
+            "isOptimal": true,
+            "bossDamage": 0,
+            "playerDamage": 0,
+            "outcomeText": "¡Exacto! El NoD solo impide que la decisión se vuelva definitiva (final), pero no suspende su carácter vinculante provisional.",
+            "nextStageId": "e2-3"
+          },
+          {
+            "id": "e2-d2b",
+            "label": "Aceptar que el NoD deja sin efecto la decisión hasta que haya laudo arbitral.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 6,
+            "outcomeText": "Perdiste -6 HP. Confundiste vinculatoriedad provisional con definitividad.",
+            "nextStageId": "e2-3"
+          }
+        ]
+      },
+      {
+        "stageId": "e2-3",
+        "narrative": "Etapa 3/3: Tras el NoD, se abre la ventana de Amicable Settlement (28 días en FIDIC). ¿Cómo la gestionas estratégicamente?",
+        "decisions": [
+          {
+            "id": "e2-d3a",
+            "label": "Ejecutar la decisión vinculante del DAAB y proponer negociación estructurada sin renunciar al arbitraje al vencer el plazo.",
+            "isOptimal": true,
+            "bossDamage": 0,
+            "playerDamage": 0,
+            "outcomeText": "¡Expediente completado! Protegiste el flujo de caja y cumpliste la condición previa al arbitraje.",
+            "nextStageId": null
+          },
+          {
+            "id": "e2-d3b",
+            "label": "Omitir el arbitraje indefinidamente esperando que el Comitente cambie de opinión.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 5,
+            "outcomeText": "Perdiste -5 HP. La inacción debilita tu posición de cobro.",
+            "nextStageId": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boss-02",
+    "type": "boss_quest",
+    "title": "Boss Quest: El Global Claim y la Disrupción Silenciosa",
+    "pillarsInvolved": [
+      "P2_RESPONSABILIDAD",
+      "P3_CONSTRUCCION",
+      "P4_ARBITRAJE"
+    ],
+    "level": 3,
+    "bossName": "El Perito Forense Implausible",
+    "bossMaxHp": 140,
+    "xpReward": 260,
+    "goldReward": 140,
+    "badgeReward": "Maestro del Measured Mile",
+    "sources": [
+      "Volumen 122 - Reclamos Globales (Sharon Grados, 2025)",
+      "Volumen 122 - Disrupción y atraso (Yuri Vega Mere, 2025)",
+      "Glosario Avanzado (Measured Mile, Eichleay, Constructive Acceleration)"
+    ],
+    "stages": [
+      {
+        "stageId": "b2-1",
+        "narrative": "Asalto 1/4 [Construcción]: El Contratista presenta un Global Claim por US$ 15M agrupando 14 eventos distintos sin desagregar causalidad ni monto por evento. Como defensa del Comitente, ¿cómo atacas primero el reclamo?",
+        "decisions": [
+          {
+            "id": "b2-1a",
+            "label": "Exigir la individualización del nexo causal (causation) entre cada evento imputable y su impacto específico, salvo imposibilidad práctica genuina no atribuible al reclamante.",
+            "isOptimal": true,
+            "bossDamage": 35,
+            "playerDamage": 0,
+            "outcomeText": "¡Golpe crítico (-35 HP al Jefe)! Desnudaste la debilidad estructural del Global Claim (Vol. 122, S. Grados).",
+            "nextStageId": "b2-2"
+          },
+          {
+            "id": "b2-1b",
+            "label": "Aceptar la suma global y discutir solo si las facturas tienen IGV.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 14,
+            "outcomeText": "¡Contraataque (-14 HP)! Dejaste pasar el defecto central de causalidad.",
+            "nextStageId": "b2-2"
+          }
+        ]
+      },
+      {
+        "stageId": "b2-2",
+        "narrative": "Asalto 2/4 [Responsabilidad Civil]: Ahora el Contratista reformula su reclamo como Disruption Claim por pérdida de productividad debido a stacking of trades (superposición de cuadrillas). ¿Qué metodología probatoria exiges o aplicas para validar el quantum?",
+        "decisions": [
+          {
+            "id": "b2-2a",
+            "label": "El método Measured Mile, comparando el rendimiento en un frente no impactado contra el frente impactado, descartando ineficiencias propias.",
+            "isOptimal": true,
+            "bossDamage": 35,
+            "playerDamage": 0,
+            "outcomeText": "¡Impacto certero (-35 HP al Jefe)! El Measured Mile es el estándar de oro frente a fórmulas teóricas.",
+            "nextStageId": "b2-3"
+          },
+          {
+            "id": "b2-2b",
+            "label": "Multiplicar el presupuesto original de mano de obra por un porcentaje arbitrario del 25%.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 14,
+            "outcomeText": "¡Contraataque (-14 HP)! Los porcentajes abstractos carecen de sustento probatorio en el Civil Law (Y. Vega Mere).",
+            "nextStageId": "b2-3"
+          }
+        ]
+      },
+      {
+        "stageId": "b2-3",
+        "narrative": "Asalto 3/4 [Construcción - Costos]: El Contratista reclama gastos generales de oficina central (Head Office Overhead) usando una fórmula tipo Eichleay durante 4 meses de suspensión. ¿Qué requisito financiero debe probar?",
+        "decisions": [
+          {
+            "id": "b2-3a",
+            "label": "Que la suspensión le impidió absorber esos costos fijos con otros proyectos (pérdida de oportunidad de mercado) y que mantuvo capacidad ociosa real.",
+            "isOptimal": true,
+            "bossDamage": 35,
+            "playerDamage": 0,
+            "outcomeText": "¡Bloqueo técnico (-35 HP al Jefe)! Sin prueba de pérdida de oportunidad y capacidad reservada, Eichleay no procede automáticamente.",
+            "nextStageId": "b2-4"
+          },
+          {
+            "id": "b2-3b",
+            "label": "Basta con mostrar el organigrama de la sede central en Lima.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 12,
+            "outcomeText": "¡Contraataque (-12 HP)! El organigrama no prueba daño económico ni imposibilidad de reasignación.",
+            "nextStageId": "b2-4"
+          }
+        ]
+      },
+      {
+        "stageId": "b2-4",
+        "narrative": "Asalto Final 4/4 [Arbitraje - Prueba]: En la audiencia de peritos, el perito contrario presenta un análisis de retrasos As-Planned vs As-Built ignorando cambios de secuencia masivos. ¿Cómo lo desacreditas en el contrainterrogatorio?",
+        "decisions": [
+          {
+            "id": "b2-4a",
+            "label": "Demostrar que en obras complejas con múltiples cambios de lógica constructiva, As-Planned vs As-Built no captura la ruta crítica dinámica como sí lo hace un Windows Analysis.",
+            "isOptimal": true,
+            "bossDamage": 35,
+            "playerDamage": 0,
+            "outcomeText": "¡VICTORIA (-35 HP al Jefe -> 0 HP)! Desmontaste la pericia forense ante el Tribunal Arbitral.",
+            "nextStageId": null
+          },
+          {
+            "id": "b2-4b",
+            "label": "Acusar al perito de mala fe personal sin cuestionar su metodología técnica.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 14,
+            "outcomeText": "¡Error en audiencia (-14 HP)! Los ataques ad hominem restan credibilidad frente a los árbitros.",
+            "nextStageId": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boss-03",
+    "type": "boss_quest",
+    "title": "Boss Quest: La Cláusula Escalonada y el Subcontratista",
+    "pillarsInvolved": [
+      "P1_CIVIL",
+      "P3_CONSTRUCCION",
+      "P4_ARBITRAJE"
+    ],
+    "level": 3,
+    "bossName": "El Laberinto Multiparte",
+    "bossMaxHp": 130,
+    "xpReward": 250,
+    "goldReward": 130,
+    "badgeReward": "Arquitecto Multiparte",
+    "sources": [
+      "Volumen 122 - Cláusulas escalonadas (Bernardo Cremades, 2025)",
+      "Volumen 122 - Subcontratos y arbitraje multiparte (Brekoulakis & El Far, 2025)"
+    ],
+    "stages": [
+      {
+        "stageId": "b3-1",
+        "narrative": "Asalto 1/3 [Arbitraje]: El Contratista demanda al Comitente saltándose una reunión de gerentes de 15 días prevista en la cláusula escalonada. El Comitente pide anular el arbitraje por falta de jurisdicción. ¿Cuál es la solución doctrinal correcta?",
+        "decisions": [
+          {
+            "id": "b3-1a",
+            "label": "Calificar la etapa previa como cuestión de admisibilidad (no de jurisdicción), permitiendo al Tribunal suspender brevemente para negociar o continuar si la negociación es fútil.",
+            "isOptimal": true,
+            "bossDamage": 45,
+            "playerDamage": 0,
+            "outcomeText": "¡Golpe preciso (-45 HP al Jefe)! Aplicaste la tesis de Bernardo Cremades sobre cláusulas escalonadas.",
+            "nextStageId": "b3-2"
+          },
+          {
+            "id": "b3-1b",
+            "label": "Declarar la nulidad total del convenio arbitral.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 15,
+            "outcomeText": "¡Contraataque (-15 HP)! Confundiste admisibilidad con existencia del convenio arbitral.",
+            "nextStageId": "b3-2"
+          }
+        ]
+      },
+      {
+        "stageId": "b3-2",
+        "narrative": "Asalto 2/3 [Construcción & Civil]: El Subcontratista reclama su pago al Contratista, quien invoca una cláusula \"pay-if-paid\" porque el Comitente aún no aprueba la valorización. ¿Qué riesgo jurídico enfrentan las cláusulas back-to-back mal redactadas?",
+        "decisions": [
+          {
+            "id": "b3-2a",
+            "label": "Si el impago del Comitente se debe a culpa del propio Contratista, este no puede oponer la condición al Subcontratista (buena fe / impedimento de condición, art. 176 CC).",
+            "isOptimal": true,
+            "bossDamage": 45,
+            "playerDamage": 0,
+            "outcomeText": "¡Impacto directo (-45 HP al Jefe)! Evitaste el abuso de la cláusula condicional en cadena back-to-back.",
+            "nextStageId": "b3-3"
+          },
+          {
+            "id": "b3-2b",
+            "label": "El Subcontratista jamás puede cobrar aunque el Contratista haya causado el rechazo del Comitente.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 14,
+            "outcomeText": "¡Contraataque (-14 HP)! Nadie puede beneficiarse de su propio incumplimiento para impedir la condición.",
+            "nextStageId": "b3-3"
+          }
+        ]
+      },
+      {
+        "stageId": "b3-3",
+        "narrative": "Asalto Final 3/3 [Arbitraje Multiparte]: El Subcontratista tiene convenio arbitral ante otro centro distinto al del contrato principal. ¿Cómo previenes laudos contradictorios en futuros contratos?",
+        "decisions": [
+          {
+            "id": "b3-3a",
+            "label": "Diseñar cláusulas arbitrales back-to-back compatibles con consentimiento expreso de joinder (incorporación) y consolidación ante el mismo centro.",
+            "isOptimal": true,
+            "bossDamage": 40,
+            "playerDamage": 0,
+            "outcomeText": "¡VICTORIA (-40 HP al Jefe -> 0 HP)! Dominaste la ingeniería arbitral multiparte de Brekoulakis & El Far.",
+            "nextStageId": null
+          },
+          {
+            "id": "b3-3b",
+            "label": "Dejar los convenios arbitrales incompatibles y esperar que un juez ordene la acumulación forzosa.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 14,
+            "outcomeText": "¡Error (-14 HP)! Sin consentimiento arbitral compatible, los tribunales no pueden forzar la consolidación.",
+            "nextStageId": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boss-04",
+    "type": "boss_quest",
+    "title": "Boss Quest: La Trampa de los Actos Propios y el Hardship",
+    "pillarsInvolved": [
+      "P1_CIVIL",
+      "P2_RESPONSABILIDAD",
+      "P3_CONSTRUCCION"
+    ],
+    "level": 3,
+    "bossName": "La Paradoja del Desequilibrio",
+    "bossMaxHp": 130,
+    "xpReward": 240,
+    "goldReward": 130,
+    "badgeReward": "Estratega de la Buena Fe",
+    "sources": [
+      "La doctrina de los actos propios (Cecilia O'Neill, 2021)",
+      "Excesiva onerosidad, hardship y cláusula hardship (Sergio García Long)",
+      "Volumen 122 - Buena fe en contratos de construcción (S. García Long) y Rebus Sic Stantibus (T. Darowski)"
+    ],
+    "stages": [
+      {
+        "stageId": "b4-1",
+        "narrative": "Asalto 1/3 [Civil - Hardship]: El precio internacional del acero sube un 85% por una crisis arancelaria global, rompiendo el equilibrio del contrato a suma alzada. ¿Por qué NO puedes alegar fuerza mayor (art. 1315 CC)?",
+        "decisions": [
+          {
+            "id": "b4-1a",
+            "label": "Porque la ejecución sigue siendo físicamente posible; la figura aplicable es la excesiva onerosidad / hardship (art. 1440 CC o cláusula hardship), no la imposibilidad de la fuerza mayor.",
+            "isOptimal": true,
+            "bossDamage": 45,
+            "playerDamage": 0,
+            "outcomeText": "¡Golpe exacto (-45 HP al Jefe)! Distinguiste con precisión imposibilidad (force majeure) de onerosidad extrema (hardship).",
+            "nextStageId": "b4-2"
+          },
+          {
+            "id": "b4-1b",
+            "label": "Sí es fuerza mayor porque resulta más caro comprar acero.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 15,
+            "outcomeText": "¡Contraataque (-15 HP)! El encarecimiento económico no configura imposibilidad irresistible bajo el art. 1315 CC.",
+            "nextStageId": "b4-2"
+          }
+        ]
+      },
+      {
+        "stageId": "b4-2",
+        "narrative": "Asalto 2/3 [Civil - Actos Propios]: Durante 4 meses el Comitente participó en mesas de reajuste de precios reconociendo el desequilibrio del acero, pero al llegar a arbitraje alega que la suma alzada prohíbe cualquier reajuste. ¿Qué defensa invocas?",
+        "decisions": [
+          {
+            "id": "b4-2a",
+            "label": "La doctrina de los actos propios (venire contra factum proprium), demostrando conducta vinculante previa, confianza legítima e incoherencia injustificada.",
+            "isOptimal": true,
+            "bossDamage": 45,
+            "playerDamage": 0,
+            "outcomeText": "¡Impacto sólido (-45 HP al Jefe)! Desarticulaste la contradicción del Comitente con la tesis de Cecilia O'Neill.",
+            "nextStageId": "b4-3"
+          },
+          {
+            "id": "b4-2b",
+            "label": "Sostener que la suma alzada significa que el precio es siempre referencial.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 14,
+            "outcomeText": "¡Contraataque (-14 HP)! Confundiste suma alzada con precios unitarios.",
+            "nextStageId": "b4-3"
+          }
+        ]
+      },
+      {
+        "stageId": "b4-3",
+        "narrative": "Asalto Final 3/3 [Construcción & Civil]: ¿Qué remedio solicitas al Tribunal Arbitral al amparo del art. 1440 CC o una cláusula hardship?",
+        "decisions": [
+          {
+            "id": "b4-3a",
+            "label": "El restablecimiento equitativo del equilibrio contractual (ajuste de precio de la partida de acero) y, solo si ello no fuera posible por la naturaleza del caso, la resolución.",
+            "isOptimal": true,
+            "bossDamage": 40,
+            "playerDamage": 0,
+            "outcomeText": "¡VICTORIA (-40 HP al Jefe -> 0 HP)! Lograste conservar el contrato reequilibrando la prestación.",
+            "nextStageId": null
+          },
+          {
+            "id": "b4-3b",
+            "label": "Exigir lucro cesante punitivo equivalente al triple del valor de la obra.",
+            "isOptimal": false,
+            "bossDamage": 0,
+            "playerDamage": 14,
+            "outcomeText": "¡Error (-14 HP)! El hardship busca reequilibrar o resolver el contrato, no imponer daños punitivos.",
+            "nextStageId": null
+          }
+        ]
+      }
+    ]
+  }
+]

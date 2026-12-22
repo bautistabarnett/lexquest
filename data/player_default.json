@@ -1,0 +1,60 @@
+{
+  "id": "player-01",
+  "name": "Jhonatan (Practicante RPG)",
+  "level": 1,
+  "xp": 0,
+  "hp": 50,
+  "maxHp": 50,
+  "mp": 32,
+  "maxMp": 32,
+  "gold": 25,
+  "legalClass": "NONE",
+  "streakDays": 0,
+  "pillarXp": {
+    "P1_CIVIL": 0,
+    "P2_RESPONSABILIDAD": 0,
+    "P3_CONSTRUCCION": 0,
+    "P4_ARBITRAJE": 0
+  },
+  "habits": [
+    {
+      "id": "hab-01",
+      "title": "Leer 15 min de doctrina / laudo / biblioteca",
+      "positive": true,
+      "negative": false,
+      "score": 0,
+      "pillar": "P1_CIVIL"
+    },
+    {
+      "id": "hab-02",
+      "title": "Analizar 1 cláusula NEC3 / FIDIC o artículo del CC",
+      "positive": true,
+      "negative": false,
+      "score": 0,
+      "pillar": "P3_CONSTRUCCION"
+    },
+    {
+      "id": "hab-03",
+      "title": "Postergar revisión de plazos / time-bar",
+      "positive": false,
+      "negative": true,
+      "score": 0,
+      "pillar": "P3_CONSTRUCCION"
+    }
+  ],
+  "dailies": [
+    {
+      "id": "day-01",
+      "title": "Completar 4 micro-retos diarios (Repaso SRS)",
+      "completedToday": false,
+      "streak": 0
+    },
+    {
+      "id": "day-02",
+      "title": "Resolver 1 reto 'Caza el Error' contractual",
+      "completedToday": false,
+      "streak": 0
+    }
+  ],
+  "srsProgress": {}
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "wr-01",
+    "pillar": "P3_CONSTRUCCION",
+    "level": 2,
+    "title": "Redacción de Alerta Temprana (NEC3/NEC4 Cláusula 15/16)",
+    "scenario": "Eres el Contract Manager del Contratista. Hoy detectaste que la liberación de interferencias eléctricas en el Sector B lleva 10 días de atraso y podría impactar la ruta crítica en 3 semanas. Redacta el núcleo de la Notificación de Alerta Temprana dirigida al Project Manager.",
+    "xpReward": 60,
+    "goldReward": 30,
+    "rubric": [
+      { "label": "Identifica expresamente la Alerta Temprana / Early Warning y cláusula 15/16", "keywords": ["alerta temprana", "early warning", "15", "16"], "points": 25 },
+      { "label": "Describe el hecho de riesgo (interferencia eléctrica / Sector B) de forma objetiva", "keywords": ["interferencia", "sector b", "eléctric", "electric"], "points": 25 },
+      { "label": "Advierte el impacto potencial en plazo / ruta crítica / costo", "keywords": ["plazo", "ruta crítica", "ruta critica", "costo", "impacto", "fecha"], "points": 25 },
+      { "label": "Solicita reunión de reducción de riesgos (Risk Reduction Meeting) con espíritu colaborativo", "keywords": ["reunión", "reunion", "reducción", "reduccion", "mitigar", "mitigación"], "points": 25 }
+    ],
+    "modelAnswer": "Asunto: Notificación de Alerta Temprana (Cláusula 15.1/16.1 NEC ECC) - Interferencia eléctrica Sector B. Estimado Project Manager: De conformidad con la cláusula 15.1/16.1 del Contrato, notificamos como Alerta Temprana la falta de liberación de las interferencias eléctricas en el Sector B. Este evento podría afectar la secuencia constructiva, incrementar los costos e impactar la Fecha de Terminación (ruta crítica). Solicitamos convocar a una Reunión de Reducción de Riesgos para evaluar medidas conjuntas de mitigación."
+  },
+  {
+    "id": "wr-02",
+    "pillar": "P4_ARBITRAJE",
+    "level": 2,
+    "title": "Notice of Dissatisfaction (NoD) frente a Decisión del DAAB",
+    "scenario": "El DAAB acaba de emitir una decisión parcial desestimando tu reclamo por condiciones físicas imprevistas. Tienes 28 días bajo FIDIC (Subcláusula 21.4) para evitar que quede definitiva. Redacta el núcleo del Notice of Dissatisfaction.",
+    "xpReward": 65,
+    "goldReward": 35,
+    "rubric": [
+      { "label": "Califica expresamente el documento como Notice of Dissatisfaction (NoD) bajo Subcláusula 21.4", "keywords": ["dissatisfaction", "desacuerdo", "21.4", "nod"], "points": 25 },
+      { "label": "Identifica la decisión del DAAB impugnada y fecha de emisión", "keywords": ["daab", "dab", "decisión", "decision"], "points": 25 },
+      { "label": "Expresa las razones de disconformidad (condiciones físicas imprevistas / error técnico-contractual)", "keywords": ["imprevist", "razones", "disconformidad", "fundamento", "error"], "points": 25 },
+      { "label": "Reserva el derecho de someter la controversia a Amicable Settlement y Arbitraje", "keywords": ["arbitraje", "amicable", "trato directo", "reserva"], "points": 25 }
+    ],
+    "modelAnswer": "Asunto: Notice of Dissatisfaction (Subcláusula 21.4.4 FIDIC). Por medio de la presente, dentro del plazo de 28 días, notificamos formalmente nuestro desacuerdo (Notice of Dissatisfaction) respecto de la Decisión del DAAB sobre el reclamo de condiciones físicas imprevistas, por omitir el análisis del GBR y la prueba contemporánea. Dejamos constancia de que la decisión no adquiere carácter definitivo y nos reservamos el derecho de iniciar el periodo de Amicable Settlement y posterior Arbitraje."
+  },
+  {
+    "id": "wr-03",
+    "pillar": "P1_CIVIL",
+    "level": 2,
+    "title": "Excepción de Caducidad (Art. 2003 CC / LCE)",
+    "scenario": "El Contratista presenta una demanda arbitral 45 días hábiles después de notificada la denegatoria expresa de su Ampliación de Plazo N° 04 en una obra pública. Redacta el argumento central de tu Excepción de Caducidad.",
+    "xpReward": 60,
+    "goldReward": 30,
+    "rubric": [
+      { "label": "Plantea expresamente la Excepción de Caducidad (no prescripción)", "keywords": ["caducidad", "excepción", "excepcion"], "points": 25 },
+      { "label": "Cita el plazo perentorio de 30 días hábiles y verifica su vencimiento (45 días)", "keywords": ["30 días", "30 dias", "hábiles", "habiles", "45"], "points": 25 },
+      { "label": "Invoca el art. 2003 del Código Civil (extingue el derecho y la acción)", "keywords": ["2003", "extingue", "derecho", "acción", "accion"], "points": 25 },
+      { "label": "Precisa que la caducidad no admite interrupción ni suspensión y procede de oficio", "keywords": ["interrupción", "interrupcion", "suspensión", "suspension", "oficio", "pleno derecho"], "points": 25 }
+    ],
+    "modelAnswer": "Formulamos Excepción de Caducidad contra la pretensión referida a la Ampliación de Plazo N° 04. Conforme al plazo perentorio de 30 días hábiles previsto en la normativa de contrataciones públicas, el Contratista disponía hasta el día 30 para someter la denegatoria a arbitraje; al haber demandado a los 45 días hábiles, ha operado la caducidad de pleno derecho. Conforme al artículo 2003 del Código Civil, la caducidad extingue el derecho y la acción correspondiente, no admite interrupción ni suspensión, y debe ser declarada improcedente."
+  },
+  {
+    "id": "wr-04",
+    "pillar": "P2_RESPONSABILIDAD",
+    "level": 3,
+    "title": "Solicitud de Reducción de Penalidad (Art. 1346 CC)",
+    "scenario": "El Comitente aplicó el 10% máximo de penalidad moratoria por un retraso de 4 días en la entrega documental final, pese a que la planta ya estaba operando en toma de posesión parcial al 95%. Redacta el argumento central solicitando la reducción equitativa.",
+    "xpReward": 70,
+    "goldReward": 35,
+    "rubric": [
+      { "label": "Invoca expresamente el artículo 1346 del Código Civil", "keywords": ["1346", "código civil", "codigo civil"], "points": 25 },
+      { "label": "Sustenta que la penalidad es manifiestamente excesiva frente a la entidad del atraso (4 días)", "keywords": ["manifiestamente excesiva", "desproporcion", "excesiva", "4 días", "4 dias"], "points": 25 },
+      { "label": "Alega el cumplimiento parcial / irregular (operación del 95% / toma de posesión)", "keywords": ["cumplimiento parcial", "95%", "toma de posesión", "toma de posesion", "irregular"], "points": 25 },
+      { "label": "Solicita al Tribunal Arbitral la reducción equitativa del monto penal", "keywords": ["reducción", "reduccion", "equitativa", "tribunal"], "points": 25 }
+    ],
+    "modelAnswer": "Solicitamos al Tribunal Arbitral que, al amparo del artículo 1346 del Código Civil, reduzca equitativamente la penalidad moratoria aplicada. Primero, la pena del 10% resulta manifiestamente excesiva y desproporcionada frente a un atraso meramente documental de 4 días. Segundo, la obligación principal había sido cumplida en lo sustancial (95% operativo tras la toma de posesión parcial del Comitente), por lo que mantener el tope máximo configuraría un enriquecimiento injustificado."
+  }
+]
