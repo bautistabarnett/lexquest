@@ -1,0 +1,144 @@
+{
+  "units": [
+    {
+      "id": "unit-p3-notices",
+      "nodeCode": "P3-N2-01",
+      "pillar": "P3_CONSTRUCCION",
+      "level": 2,
+      "title": "Administración Contractual, Notices y Time Bars",
+      "bossQuestId": "boss-01",
+      "guidebook": {
+        "summary": "En contratos de construcción (FIDIC, NEC y LCE), tener la razón técnica no basta: debes activar y preservar tu derecho (entitlement) cumpliendo los plazos fatales de notificación (time bars) y documentando los hechos en tiempo real.",
+        "cards": [
+          {
+            "title": "Condition Precedent y Time Bar",
+            "norm": "FIDIC 20.1 / 20.2 · NEC 61.3",
+            "rule": "El aviso oportuno (28 días en FIDIC, 8 semanas en NEC) es requisito previo indispensable para conservar el derecho a plazo y costo.",
+            "trap": "Esperar a tener el monto exacto para notificar suele hacer vencer el time-bar y extinguir el entitlement."
+          },
+          {
+            "title": "Contemporary Records",
+            "norm": "Glosario Intermedio · SCL Protocol",
+            "rule": "Son registros elaborados al tiempo de los hechos (diarios de obra, reportes, metrados, correos) que prueban causalidad e impacto.",
+            "trap": "Las reconstrucciones posteriores sin respaldo contemporáneo pierden fuerza probatoria en arbitraje."
+          },
+          {
+            "title": "Fair Determination",
+            "norm": "FIDIC Subcláusula 3.7",
+            "rule": "El Ingeniero/Administrador debe consultar a ambas partes y emitir una determinación justa y objetiva, no un rechazo discrecional.",
+            "trap": "El silencio o rechazo sin motivación activa la cristalización de la disputa hacia el DAAB."
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "les-p3-n2-01-1",
+          "order": 1,
+          "title": "Preservación de Derechos y Ruta de Reclamación",
+          "xpReward": 50,
+          "goldReward": 25,
+          "exercises": [
+            {
+              "id": "ex-v2-01",
+              "type": "match_pairs",
+              "prompt": "Empareja cada concepto clave de gestión contractual con su función exacta:",
+              "pairs": [
+                { "id": "p1", "left": "Time Bar", "right": "Caducidad contractual por aviso fuera de plazo" },
+                { "id": "p2", "left": "Contemporary Records", "right": "Registros elaborados al tiempo de los hechos" },
+                { "id": "p3", "left": "Entitlement", "right": "Derecho contractual concreto a tiempo o dinero" },
+                { "id": "p4", "left": "Condition Precedent", "right": "Requisito previo indispensable para conservar un derecho" }
+              ],
+              "feedback": {
+                "sourceTitle": "Glosario Intermedio de Construcción",
+                "normOrClause": "FIDIC 20.1 / NEC 61.3",
+                "explanation": "Estos cuatro pilares articulan la 'claims culture': identificar el entitlement, cumplir la condition precedent para evitar el time-bar y sustentar con contemporary records."
+              }
+            },
+            {
+              "id": "ex-v2-02",
+              "type": "fill_blank",
+              "prompt": "Completa la regla sobre la caducidad en el Código Civil peruano:",
+              "template": "La caducidad extingue el {{0}} y la {{1}} correspondiente, y puede ser declarada {{2}} por el tribunal.",
+              "wordBank": ["derecho", "acción", "de oficio", "suspensión", "interés"],
+              "correctTokens": ["derecho", "acción", "de oficio"],
+              "feedback": {
+                "sourceTitle": "Prescripción y caducidad (Mario Castillo Freyre, 2026)",
+                "normOrClause": "Arts. 2003 y 2006 del Código Civil",
+                "explanation": "A diferencia de la prescripción (que solo extingue la acción y requiere invocación de parte), la caducidad extingue derecho y acción y opera incluso de oficio."
+              }
+            },
+            {
+              "id": "ex-v2-03",
+              "type": "order_steps",
+              "prompt": "Ordena cronológicamente el ciclo estándar de una reclamación bajo FIDIC:",
+              "stepsInOrder": [
+                "Ocurrencia del evento en obra",
+                "Notice of Claim dentro de 28 días",
+                "Registro de Contemporary Records",
+                "Presentación del Fully Detailed Claim",
+                "Fair Determination del Ingeniero"
+              ],
+              "feedback": {
+                "sourceTitle": "Glosario Intermedio · FIDIC Red/Yellow Book",
+                "normOrClause": "Subcláusulas 20.2 y 3.7 FIDIC",
+                "explanation": "Un evento genera primero el Notice (para evitar el time-bar), luego la recopilación de registros contemporáneos, el desarrollo completo del reclamo y finalmente la determinación del Ingeniero."
+              }
+            },
+            {
+              "id": "ex-v2-04",
+              "type": "classify",
+              "prompt": "Clasifica cada elemento según corresponda a un 'Registro Contemporáneo' o a una 'Reclamación Extemporánea / Débil':",
+              "categories": [
+                { "id": "cat_ok", "label": "Registro Contemporáneo Sólido" },
+                { "id": "cat_weak", "label": "Soporte Débil / Extemporáneo" }
+              ],
+              "items": [
+                { "text": "Asiento diario en Cuaderno de Obra con metrados", "categoryId": "cat_ok" },
+                { "text": "Declaración jurada firmada 1 año después", "categoryId": "cat_weak" },
+                { "text": "Parte diario de equipos paralizados visado en campo", "categoryId": "cat_ok" },
+                { "text": "Global Claim sin cronología ni desagregación", "categoryId": "cat_weak" }
+              ],
+              "feedback": {
+                "sourceTitle": "Glosario Intermedio & Vol. 122 (Sharon Grados)",
+                "normOrClause": "Substantiation Burden",
+                "explanation": "Los tribunales arbitrales privilegian los registros contemporáneos frente a declaraciones retrospectivas o reclamos globales sin sustento causal."
+              }
+            },
+            {
+              "id": "ex-v2-05",
+              "type": "caza_error",
+              "context": "Detecta el segmento jurídicamente inválido en esta cláusula de notificación:",
+              "segments": [
+                { "id": "s1", "text": "El Contratista notificará el evento dentro de los 28 días desde que tuvo conocimiento;" },
+                { "id": "s2", "text": "si omite el aviso, el plazo se prorrogará automáticamente hasta la liquidación final" },
+                { "id": "s3", "text": "sin afectar su derecho a EOT ni costos." }
+              ],
+              "flawedSegmentId": "s2",
+              "feedback": {
+                "sourceTitle": "Glosario Intermedio (Time Bar) · Vol. 126",
+                "normOrClause": "FIDIC Subcláusula 20.1 / 20.2",
+                "explanation": "Si la cláusula opera como condition precedent (time-bar), omitir el aviso dentro del plazo extingue el derecho; jamás lo prorroga automáticamente."
+              }
+            },
+            {
+              "id": "ex-v2-06",
+              "type": "micro_caso",
+              "prompt": "Hoy es el día 25 desde que una interferencia no liberada paralizó la ruta crítica bajo FIDIC (plazo de aviso: 28 días), pero aún no tienes la cotización final de los subcontratistas. ¿Qué haces?",
+              "options": [
+                "Enviar hoy el Notice of Claim describiendo el evento y sus consecuencias potenciales, reservando la cuantificación para el Fully Detailed Claim.",
+                "Esperar al día 35 para enviar un solo documento con los montos exactos.",
+                "No notificar nada hasta que el Ingeniero pregunte por el atraso."
+              ],
+              "correctIndex": 0,
+              "feedback": {
+                "sourceTitle": "Volumen 126 · Glosario Intermedio",
+                "normOrClause": "FIDIC Subcláusula 20.2.1 vs 20.2.4",
+                "explanation": "El Notice inicial no exige cuantificación definitiva; sirve para alertar y preservar el derecho antes del día 28. La cuantificación va después en el Fully Detailed Claim."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
