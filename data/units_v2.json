@@ -1,6 +1,111 @@
 {
   "units": [
     {
+      "id": "unit-p1-n1-acto",
+      "nodeCode": "P1-N1-01",
+      "pillar": "P1_CIVIL",
+      "level": 1,
+      "title": "Acto Jurídico, Representación y Contrato de Obra",
+      "bossQuestId": null,
+      "guidebook": {
+        "summary": "Antes de administrar un contrato de construcción debes dominar los requisitos de validez del acto jurídico (art. 140 CC), el régimen de representación en adendas/actas (art. 161 CC) y la naturaleza de resultado del contrato de obra (art. 1771 CC).",
+        "cards": [
+          {
+            "title": "Validez vs. Ineficacia en Obra",
+            "norm": "Arts. 140, 161 y 219 CC · Acto Jurídico (Castillo Freyre)",
+            "rule": "Un acuerdo firmado por un residente sin poder no es nulo por objeto imposible, sino ineficaz frente al representado salvo ratificación.",
+            "trap": "Pedir nulidad absoluta cuando el supuesto real es falta o exceso de representación."
+          },
+          {
+            "title": "Contrato de Obra vs. Locación",
+            "norm": "Arts. 1764 y 1771 CC",
+            "rule": "En el contrato de obra el contratista asume una obligación de resultado (obra determinada); en la locación asume una obligación de medios.",
+            "trap": "Confundir la supervisión (medios) con la ejecución de la obra (resultado)."
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "les-p1-n1-1",
+          "order": 1,
+          "title": "Validez del Acto y Representación en Obra",
+          "xpReward": 40,
+          "goldReward": 20,
+          "exercises": [
+            {
+              "id": "ex-p1n1-1",
+              "type": "match_pairs",
+              "prompt": "Empareja cada artículo del Código Civil con su regla:",
+              "pairs": [
+                {
+                  "id": "c1",
+                  "left": "Art. 140 CC",
+                  "right": "Agente capaz, objeto física/jurídicamente posible, fin lícito y forma"
+                },
+                {
+                  "id": "c2",
+                  "left": "Art. 161 CC",
+                  "right": "Ineficacia del acto celebrado por falso procurador"
+                },
+                {
+                  "id": "c3",
+                  "left": "Art. 162 CC",
+                  "right": "Ratificación del acto por el representado"
+                },
+                {
+                  "id": "c4",
+                  "left": "Art. 1771 CC",
+                  "right": "Definición del contrato de obra (obligación de resultado)"
+                }
+              ],
+              "feedback": {
+                "sourceTitle": "Acto Jurídico (Castillo Freyre & Molina, 2026)",
+                "normOrClause": "Arts. 140, 161, 162 y 1771 CC",
+                "explanation": "Estas cuatro normas forman la base dogmática de cualquier contrato de construcción y de la validez de sus adendas."
+              }
+            },
+            {
+              "id": "ex-p1n1-2",
+              "type": "fill_blank",
+              "prompt": "Completa la regla sobre el contrato de obra (art. 1771 CC):",
+              "template": "Por el contrato de obra el contratista se obliga a hacer una {{0}} determinada y el comitente a pagarle una {{1}}.",
+              "wordBank": [
+                "obra",
+                "retribución",
+                "diligencia",
+                "fianza"
+              ],
+              "correctTokens": [
+                "obra",
+                "retribución"
+              ],
+              "feedback": {
+                "sourceTitle": "Código Civil Peruano",
+                "normOrClause": "Art. 1771 CC",
+                "explanation": "El objeto esencial es la entrega de una obra determinada (resultado) a cambio de una retribución."
+              }
+            },
+            {
+              "id": "ex-p1n1-3",
+              "type": "micro_caso",
+              "prompt": "El jefe de obra firma una adenda reduciendo el plazo en 20 días sin poder inscrito. ¿Cómo puede volverse eficaz frente a la empresa?",
+              "options": [
+                "Mediante ratificación expresa o tácita del representante legal con facultades suficientes (art. 162 CC).",
+                "Automáticamente si pasaron 5 días hábiles.",
+                "Es imposible porque es nulo de pleno derecho."
+              ],
+              "correctIndex": 0,
+              "feedback": {
+                "sourceTitle": "Acto Jurídico (Castillo Freyre & Molina)",
+                "normOrClause": "Art. 162 del Código Civil",
+                "explanation": "El acto ineficaz por defecto de representación puede ser ratificado por el representado con efecto retroactivo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "unit-p1-actos-propios",
       "nodeCode": "P1-N2-01",
       "pillar": "P1_CIVIL",
@@ -313,6 +418,235 @@
       ]
     },
     {
+      "id": "unit-p1-n3-comparado",
+      "nodeCode": "P1-N3-01",
+      "pillar": "P1_CIVIL",
+      "level": 3,
+      "title": "Excesiva Onerosidad, Hardship y Rebus Sic Stantibus",
+      "bossQuestId": "boss-04",
+      "guidebook": {
+        "summary": "En contratos de larga duración, eventos extraordinarios pueden romper el equilibrio económico sin hacer imposible la obra. Aquí convergen el art. 1440 CC, los Principios UNIDROIT y la práctica de cláusulas hardship.",
+        "cards": [
+          {
+            "title": "Tres Niveles de Análisis",
+            "norm": "Sergio García Long (Foro Jurídico N° 20)",
+            "rule": "Debe distinguirse: (1) Excesiva onerosidad del Código Civil, (2) Hardship en UNIDROIT y (3) Cláusula hardship pactada.",
+            "trap": "Invocar art. 1440 CC cuando el riesgo de variación de precios fue asumido expresamente en el contrato."
+          },
+          {
+            "title": "Rebus Sic Stantibus en Jurisprudencia Comparada",
+            "norm": "Vol. 122 (Tomasz Darowski)",
+            "rule": "La revisión judicial/arbitral por alteración extraordinaria de circunstancias exige demostrar que el desequilibrio excede el riesgo normal del negocio.",
+            "trap": "Alegar hardship por simples fluctuaciones ordinarias de mercado."
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "les-p1-n3-1",
+          "order": 1,
+          "title": "Circunstancias Inesperadas: Hardship vs. Fuerza Mayor",
+          "xpReward": 65,
+          "goldReward": 35,
+          "exercises": [
+            {
+              "id": "ex-p1n3-1",
+              "type": "classify",
+              "prompt": "Clasifica cada supuesto como Fuerza Mayor (imposibilidad) o Hardship (desequilibrio económico):",
+              "categories": [
+                {
+                  "id": "fm",
+                  "label": "Fuerza Mayor (Art. 1315 CC)"
+                },
+                {
+                  "id": "hs",
+                  "label": "Hardship / Excesiva Onerosidad"
+                }
+              ],
+              "items": [
+                {
+                  "text": "Alza del 90% en el precio internacional del acero por crisis arancelaria",
+                  "categoryId": "hs"
+                },
+                {
+                  "text": "Terremoto que destruye el acceso único a la cantera impidiendo extraer material",
+                  "categoryId": "fm"
+                },
+                {
+                  "text": "Devaluación abrupta que triplica el costo de equipos importados",
+                  "categoryId": "hs"
+                },
+                {
+                  "text": "Norma imperativa que prohíbe definitivamente usar cierto insumo químico",
+                  "categoryId": "fm"
+                }
+              ],
+              "feedback": {
+                "sourceTitle": "Excesiva onerosidad, hardship y cláusula hardship (Sergio García Long)",
+                "normOrClause": "Art. 1315 CC vs. Art. 1440 CC",
+                "explanation": "La fuerza mayor impide ejecutar; el hardship mantiene la posibilidad física pero vuelve el cumplimiento excesivamente oneroso."
+              }
+            },
+            {
+              "id": "ex-p1n3-2",
+              "type": "fill_blank",
+              "prompt": "Completa el límite de procedencia del artículo 1440 CC:",
+              "template": "Si la excesiva onerosidad se produce por acontecimientos {{0}} e {{1}}, la parte perjudicada puede solicitar que se {{2}} la contraprestación.",
+              "wordBank": [
+                "extraordinarios",
+                "imprevisibles",
+                "aumente",
+                "anule",
+                "suspenda"
+              ],
+              "correctTokens": [
+                "extraordinarios",
+                "imprevisibles",
+                "aumente"
+              ],
+              "feedback": {
+                "sourceTitle": "Código Civil Peruano",
+                "normOrClause": "Art. 1440 CC",
+                "explanation": "El remedio primario del art. 1440 CC es restablecer el equilibrio (reducir la prestación o aumentar la contraprestación), y solo subsidiariamente resolver."
+              }
+            },
+            {
+              "id": "ex-p1n3-3",
+              "type": "caza_error",
+              "context": "Detecta el error en esta demanda arbitral sobre excesiva onerosidad:",
+              "segments": [
+                {
+                  "id": "s1",
+                  "text": "Solicitamos el reajuste del precio por excesiva onerosidad,"
+                },
+                {
+                  "id": "s2",
+                  "text": "aunque la cláusula 14.2 del contrato asignó expresamente al Contratista el riesgo de fluctuación de precios de insumos,"
+                },
+                {
+                  "id": "s3",
+                  "text": "invocando la subida del 15% del cemento."
+                }
+              ],
+              "flawedSegmentId": "s2",
+              "feedback": {
+                "sourceTitle": "Sergio García Long · Vol. 122 (T. Darowski)",
+                "normOrClause": "Asignación contractual del riesgo (Art. 1441 CC)",
+                "explanation": "No procede la excesiva onerosidad cuando el riesgo del evento fue asumido expresamente por la parte perjudicada o entra en el álea normal del contrato."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-p2-n1-base",
+      "nodeCode": "P2-N1-01",
+      "pillar": "P2_RESPONSABILIDAD",
+      "level": 1,
+      "title": "Inejecución de Obligaciones y Factores de Atribución",
+      "bossQuestId": null,
+      "guidebook": {
+        "summary": "La responsabilidad civil contractual requiere cuatro elementos: antijuridicidad, daño cierto, nexo causal adecuado y factor de atribución (culpa leve, culpa inexcusable o dolo).",
+        "cards": [
+          {
+            "title": "Grados de Culpa y Dolo",
+            "norm": "Arts. 1318–1321 CC · Tratado Obligaciones III",
+            "rule": "Actúa con dolo quien deliberadamente no ejecuta la obligación; con culpa inexcusable quien incurre en negligencia grave.",
+            "trap": "Las cláusulas de exoneración o limitación de responsabilidad son nulas respecto del dolo o culpa inexcusable (art. 1328 CC)."
+          },
+          {
+            "title": "Carga de la Prueba del Daño",
+            "norm": "Art. 1331 CC",
+            "rule": "La prueba de los daños y perjuicios y de su cuantía corresponde al perjudicado por la inejecución de la obligación.",
+            "trap": "Presentar reclamos de sobrecostos sin respaldo documental contemporáneo."
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "les-p2-n1-1",
+          "order": 1,
+          "title": "Elementos y Cláusulas Limitativas (Art. 1328 CC)",
+          "xpReward": 40,
+          "goldReward": 20,
+          "exercises": [
+            {
+              "id": "ex-p2n1-1",
+              "type": "match_pairs",
+              "prompt": "Empareja cada factor de atribución o límite con su definición:",
+              "pairs": [
+                {
+                  "id": "f1",
+                  "left": "Dolo (Art. 1318 CC)",
+                  "right": "Inejecución deliberada de la obligación"
+                },
+                {
+                  "id": "f2",
+                  "left": "Culpa Inexcusable (Art. 1319)",
+                  "right": "Negligencia grave"
+                },
+                {
+                  "id": "f3",
+                  "left": "Culpa Leve (Art. 1320)",
+                  "right": "Omitir diligencia ordinaria exigida por la naturaleza"
+                },
+                {
+                  "id": "f4",
+                  "left": "Art. 1328 CC",
+                  "right": "Nulidad de pactos que excluyan dolo o culpa inexcusable"
+                }
+              ],
+              "feedback": {
+                "sourceTitle": "Tratado de Obligaciones - Tomo III",
+                "normOrClause": "Arts. 1318, 1319, 1320 y 1328 CC",
+                "explanation": "El límite de orden público en el art. 1328 CC impide blindarse mediante topes de responsabilidad (caps) frente a dolo o culpa inexcusable."
+              }
+            },
+            {
+              "id": "ex-p2n1-2",
+              "type": "fill_blank",
+              "prompt": "Completa la regla de orden público del artículo 1328 CC:",
+              "template": "Es {{0}} toda estipulación que excluya o limite la responsabilidad por {{1}} o {{2}} del deudor.",
+              "wordBank": [
+                "nula",
+                "dolo",
+                "culpa inexcusable",
+                "culpa leve",
+                "válida"
+              ],
+              "correctTokens": [
+                "nula",
+                "dolo",
+                "culpa inexcusable"
+              ],
+              "feedback": {
+                "sourceTitle": "Tratado de Obligaciones - Tomo III",
+                "normOrClause": "Art. 1328 del Código Civil",
+                "explanation": "Solo es válido limitar o exonerar responsabilidad respecto de culpa leve."
+              }
+            },
+            {
+              "id": "ex-p2n1-3",
+              "type": "micro_caso",
+              "prompt": "Un contrato EPC fija un tope máximo de responsabilidad (Liability Cap) del 100% del precio, pero se prueba que el Contratista ocultó dolosamente fallas estructurales. ¿Aplica el tope?",
+              "options": [
+                "No. Por el art. 1328 CC, toda limitación de responsabilidad es nula frente al dolo o culpa inexcusable.",
+                "Sí, porque la autonomía privada prevalece sobre el dolo.",
+                "Solo aplica si el tope es menor al 50%."
+              ],
+              "correctIndex": 0,
+              "feedback": {
+                "sourceTitle": "Tratado de Obligaciones III",
+                "normOrClause": "Art. 1328 CC",
+                "explanation": "El cap contractual cae ante la prueba de dolo o culpa inexcusable."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "unit-p2-inejecucion",
       "nodeCode": "P2-N2-01",
       "pillar": "P2_RESPONSABILIDAD",
@@ -581,6 +915,229 @@
                 "sourceTitle": "Glosario Avanzado (Mitigation of Loss)",
                 "normOrClause": "Arts. 1326 y 1327 CC",
                 "explanation": "El perjudicado no puede reclamar daños evitables que dejó crecer por falta de diligencia ordinaria."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-p2-n3-danos",
+      "nodeCode": "P2-N3-01",
+      "pillar": "P2_RESPONSABILIDAD",
+      "level": 3,
+      "title": "Daños en Obra: Prolongación, Disrupción y Lucro Cesante",
+      "bossQuestId": "boss-02",
+      "guidebook": {
+        "summary": "En el Nivel Experto de daños en construcción se distinguen los costos ligados al tiempo (Prolongation / Head Office Overhead) de los costos por pérdida de eficiencia (Disruption), exigiendo prueba rigurosa.",
+        "cards": [
+          {
+            "title": "Prolongation vs. Disruption",
+            "norm": "Vol. 122 (Yuri Vega Mere) · SCL Protocol",
+            "rule": "Prolongation compensa permanencia extendida en obra; Disruption compensa pérdida de productividad aun sin retraso global.",
+            "trap": "Reclamar doble recuperación mezclando gastos generales de prolongación con márgenes de disrupción."
+          },
+          {
+            "title": "Deber de Mitigación",
+            "norm": "Arts. 1326 y 1327 CC · Glosario Avanzado",
+            "rule": "El contratista debe adoptar medidas razonables para reducir el impacto económico y temporal; el daño evitable no es resarcible.",
+            "trap": "Mantener cuadrillas o equipos ociosos durante meses sin reasignarlos pudiendo hacerlo."
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "les-p2-n3-1",
+          "order": 1,
+          "title": "Cuantificación Forense: Prolongation, Eichleay y Lucro Cesante",
+          "xpReward": 65,
+          "goldReward": 35,
+          "exercises": [
+            {
+              "id": "ex-p2n3-1",
+              "type": "match_pairs",
+              "prompt": "Empareja cada partida económica reclamable en obra con su naturaleza:",
+              "pairs": [
+                {
+                  "id": "d1",
+                  "left": "Prolongation Costs",
+                  "right": "Gastos generales de sitio por permanencia extendida"
+                },
+                {
+                  "id": "d2",
+                  "left": "Disruption",
+                  "right": "Pérdida de productividad sin requerir atraso final"
+                },
+                {
+                  "id": "d3",
+                  "left": "Head Office Overhead",
+                  "right": "Costos fijos de sede central (fórmula Eichleay)"
+                },
+                {
+                  "id": "d4",
+                  "left": "Loss of Profit",
+                  "right": "Lucro cesante por oportunidad impedida (prueba estricta)"
+                }
+              ],
+              "feedback": {
+                "sourceTitle": "Glosario Avanzado · Vol. 122 (Y. Vega Mere)",
+                "normOrClause": "Art. 1321 CC · Cuantificación de Daños",
+                "explanation": "Cada partida requiere una metodología probatoria distinta para evitar reclamos globales rechazados en arbitraje."
+              }
+            },
+            {
+              "id": "ex-p2n3-2",
+              "type": "classify",
+              "prompt": "Clasifica si el costo corresponde a 'Costo Directo de Variación' o a 'Prolongation Cost (ligado al tiempo)':",
+              "categories": [
+                {
+                  "id": "dir",
+                  "label": "Costo Directo de Variación"
+                },
+                {
+                  "id": "pro",
+                  "label": "Prolongation Cost (Tiempo)"
+                }
+              ],
+              "items": [
+                {
+                  "text": "Alquiler extendido de campamento y oficinas de obra",
+                  "categoryId": "pro"
+                },
+                {
+                  "text": "Concreto adicional para cimentación profunda ordenada",
+                  "categoryId": "dir"
+                },
+                {
+                  "text": "Renovación de cartas fianza y seguros por prórroga de plazo",
+                  "categoryId": "pro"
+                },
+                {
+                  "text": "Acero extra por cambio de diseño estructural",
+                  "categoryId": "dir"
+                }
+              ],
+              "feedback": {
+                "sourceTitle": "Glosario Intermedio (Time-related costs)",
+                "normOrClause": "Prolongation vs. Variation Valuation",
+                "explanation": "Los time-related costs dependen de la duración extendida de la obra, no del volumen físico de la partida adicional."
+              }
+            },
+            {
+              "id": "ex-p2n3-3",
+              "type": "micro_caso",
+              "prompt": "Para reclamar gastos generales de oficina central (Head Office Overhead) con una fórmula tipo Eichleay, ¿qué debe acreditar el Contratista?",
+              "options": [
+                "Que la suspensión/prolongación le impidió asumir otros proyectos y absorber esos costos fijos en el mercado.",
+                "Basta presentar los recibos de luz de su oficina en Lima.",
+                "No requiere prueba alguna porque se presume en el 10% del contrato."
+              ],
+              "correctIndex": 0,
+              "feedback": {
+                "sourceTitle": "Glosario Avanzado (Eichleay-like claim)",
+                "normOrClause": "Carga de la prueba del daño (Art. 1331 CC)",
+                "explanation": "Sin prueba de capacidad ociosa real y pérdida de oportunidad de absorción de costos fijos, las fórmulas teóricas fracasan."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-p3-n1-fundamentos",
+      "nodeCode": "P3-N1-01",
+      "pillar": "P3_CONSTRUCCION",
+      "level": 1,
+      "title": "Contrato de Obra, Prelación Documental y Obra Pública",
+      "bossQuestId": null,
+      "guidebook": {
+        "summary": "Un proyecto de construcción integra múltiples documentos técnicos y legales. Dominar su jerarquía (orden de prelación), las modalidades de precio (suma alzada, precios unitarios, EPC) y la obra pública (LCE) es el punto de partida.",
+        "cards": [
+          {
+            "title": "Modalidades de Precio",
+            "norm": "Índice Nivel 1 · Glosario Básico",
+            "rule": "En Suma Alzada el precio es fijo salvo variaciones ordenadas; en Precios Unitarios se paga por metrado realmente ejecutado.",
+            "trap": "Creer que en Suma Alzada el Contratista asume los cambios de alcance ordenados por el Comitente."
+          },
+          {
+            "title": "Orden de Prelación",
+            "norm": "FIDIC Subcláusula 1.5 · LCE",
+            "rule": "Resuelve contradicciones entre Contrato, Condiciones Particulares, Generales, Especificaciones y Planos.",
+            "trap": "Ignorar el orden de prelación y asumir que el plano siempre vence a las especificaciones."
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "les-p3-n1-1",
+          "order": 1,
+          "title": "Arquitectura Documental y Sistemas de Entrega",
+          "xpReward": 40,
+          "goldReward": 20,
+          "exercises": [
+            {
+              "id": "ex-p3n1-1",
+              "type": "match_pairs",
+              "prompt": "Empareja cada modalidad contractual con su característica principal:",
+              "pairs": [
+                {
+                  "id": "m1",
+                  "left": "Suma Alzada (Lump Sum)",
+                  "right": "Precio global fijo por alcance definido"
+                },
+                {
+                  "id": "m2",
+                  "left": "Precios Unitarios",
+                  "right": "Remuneración según metrados realmente ejecutados"
+                },
+                {
+                  "id": "m3",
+                  "left": "EPC / Llave en mano",
+                  "right": "Contratista asume ingeniería, procura y construcción"
+                },
+                {
+                  "id": "m4",
+                  "left": "Priority of Documents",
+                  "right": "Jerarquía para resolver contradicciones entre anexos"
+                }
+              ],
+              "feedback": {
+                "sourceTitle": "Índice Nivel 1.1–1.2 · Glosario Básico",
+                "normOrClause": "Arquitectura Contractual",
+                "explanation": "La modalidad de precio y el orden de prelación definen quién soporta variaciones de metrados y ambigüedades técnicas."
+              }
+            },
+            {
+              "id": "ex-p3n1-2",
+              "type": "order_steps",
+              "prompt": "Ordena de mayor a menor jerarquía típica en el Orden de Prelación (FIDIC 1.5):",
+              "stepsInOrder": [
+                "Acuerdo Contractual (Contract Agreement)",
+                "Condiciones Particulares (Particular Conditions)",
+                "Condiciones Generales (General Conditions)",
+                "Especificaciones Técnicas / Requerimientos",
+                "Planos (Drawings)"
+              ],
+              "feedback": {
+                "sourceTitle": "Índice Nivel 1.2 · FIDIC Subcláusula 1.5",
+                "normOrClause": "Priority of Documents",
+                "explanation": "Las condiciones particulares prevalecen sobre las generales, y las especificaciones sobre los planos en el esquema estándar."
+              }
+            },
+            {
+              "id": "ex-p3n1-3",
+              "type": "micro_caso",
+              "prompt": "En una obra pública bajo LCE, el expediente técnico tiene deficiencias graves que impiden ejecutar la cimentación tal como fue diseñada. ¿Qué corresponde?",
+              "options": [
+                "Tramitar una prestación adicional de obra y, de afectar la ruta crítica, la ampliación de plazo correspondiente.",
+                "Ejecutar el cambio sin aprobación y cobrarlo en la liquidación.",
+                "Paralizar sin anotar en el cuaderno de obra."
+              ],
+              "correctIndex": 0,
+              "feedback": {
+                "sourceTitle": "Índice Nivel 1.4 - Contratación Pública",
+                "normOrClause": "Ley de Contrataciones del Estado (LCE)",
+                "explanation": "En obra pública los adicionales requieren aprobación previa de la Entidad (y de Contraloría si superan el tope legal)."
               }
             }
           ]
@@ -947,6 +1504,219 @@
       ]
     },
     {
+      "id": "unit-p3-n3-avanzado",
+      "nodeCode": "P3-N3-01",
+      "pillar": "P3_CONSTRUCCION",
+      "level": 3,
+      "title": "Global Claims, Riesgo Geotécnico y Redacción Back-to-Back",
+      "bossQuestId": "boss-01",
+      "guidebook": {
+        "summary": "En grandes proyectos de infraestructura (EPC, túneles, subcontratos complejos), los conflictos giran en torno a Global Claims (Sharon Grados), Geotechnical Baseline Reports (Eugenio Zoppis) y cláusulas back-to-back (Walter Vásquez).",
+        "cards": [
+          {
+            "title": "Geotechnical Baseline Report (GBR)",
+            "norm": "Vol. 122 (Eugenio Zoppis)",
+            "rule": "Establece la línea base contractual de comportamiento del suelo: lo que esté dentro lo asume el Contratista; lo que la supere es riesgo del Comitente.",
+            "trap": "Tratar el GBR como documento meramente referencial sin valor vinculante."
+          },
+          {
+            "title": "Global Claims",
+            "norm": "Vol. 122 (Sharon Grados)",
+            "rule": "Agrupar múltiples eventos sin individualizar nexo causal e impacto es altamente vulnerable en arbitraje.",
+            "trap": "Solo excepcionalmente se tolera si resulta impracticable desagregar y el reclamante no causó esa imposibilidad."
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "les-p3-n3-1",
+          "order": 1,
+          "title": "Ingeniería Contractual Avanzada: GBR, Global Claims y Back-to-Back",
+          "xpReward": 65,
+          "goldReward": 35,
+          "exercises": [
+            {
+              "id": "ex-p3n3-1",
+              "type": "fill_blank",
+              "prompt": "Completa el funcionamiento del Geotechnical Baseline Report (GBR):",
+              "template": "Las condiciones del suelo dentro de la {{0}} las asume el {{1}}, y las que la superan dan derecho a ajuste como condición {{2}}.",
+              "wordBank": [
+                "línea base",
+                "contratista",
+                "imprevista",
+                "supervisión",
+                "penalidad"
+              ],
+              "correctTokens": [
+                "línea base",
+                "contratista",
+                "imprevista"
+              ],
+              "feedback": {
+                "sourceTitle": "Volumen 122 (Eugenio Zoppis, 2025)",
+                "normOrClause": "GBR + Condiciones Físicas Imprevistas",
+                "explanation": "El GBR objetiva el riesgo geológico fijando un parámetro medible de referencia."
+              }
+            },
+            {
+              "id": "ex-p3n3-2",
+              "type": "caza_error",
+              "context": "Detecta el defecto en esta cláusula de subcontrato back-to-back:",
+              "segments": [
+                {
+                  "id": "s1",
+                  "text": "El Subcontratista deberá notificar sus reclamos al Contratista en 28 días,"
+                },
+                {
+                  "id": "s2",
+                  "text": "aunque el Contratista solo tiene 14 días bajo el Contrato Principal para notificar al Comitente,"
+                },
+                {
+                  "id": "s3",
+                  "text": "perdiendo ambos el derecho si el Comitente rechaza por extemporáneo."
+                }
+              ],
+              "flawedSegmentId": "s2",
+              "feedback": {
+                "sourceTitle": "Glosario Intermedio y Avanzado (Back-to-Back Risk Transfer)",
+                "normOrClause": "Coherencia de plazos en cadena contractual",
+                "explanation": "En un back-to-back bien diseñado, el plazo del subcontratista debe ser menor (ej. 14 o 21 días) que el del contrato principal para permitir al contratista consolidar y notificar a tiempo."
+              }
+            },
+            {
+              "id": "ex-p3n3-3",
+              "type": "micro_caso",
+              "prompt": "En un contrato EPC se incluye una obligación de 'Fitness for Purpose'. ¿Qué estándar de responsabilidad impone?",
+              "options": [
+                "Garantía objetiva de resultado funcional para el propósito previsto, más exigente que la mera diligencia razonable.",
+                "Solo ejecutar conforme a las indicaciones verbales del inspector.",
+                "Exoneración total de vicios ocultos."
+              ],
+              "correctIndex": 0,
+              "feedback": {
+                "sourceTitle": "Glosario Avanzado (Fitness for Purpose)",
+                "normOrClause": "FIDIC Silver Book 4.1",
+                "explanation": "Fitness for Purpose exige que la obra sirva efectivamente para su fin, independientemente de haber actuado con diligencia estándar."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-p4-n1-convenio",
+      "nodeCode": "P4-N1-01",
+      "pillar": "P4_ARBITRAJE",
+      "level": 1,
+      "title": "Convenio Arbitral, Separabilidad y Arbitrabilidad",
+      "bossQuestId": null,
+      "guidebook": {
+        "summary": "Todo arbitraje nace del convenio arbitral (art. 13 D.L. 1071). Conocer sus requisitos de validez, la separabilidad y la arbitrabilidad en obra pública y privada evita que la controversia quede atrapada en el Poder Judicial.",
+        "cards": [
+          {
+            "title": "Kompetenz-Kompetenz y Separabilidad",
+            "norm": "Art. 41 D.L. 1071",
+            "rule": "El tribunal arbitral es el único competente para decidir sobre su propia competencia, y la nulidad del contrato principal no invalida el convenio arbitral.",
+            "trap": "Creer que impugnar la validez del contrato paraliza el arbitraje."
+          },
+          {
+            "title": "Patologías del Convenio",
+            "norm": "Art. 13 D.L. 1071 · Glosario Base",
+            "rule": "El convenio debe expresar de forma inequívoca la voluntad de someterse a arbitraje, evitando opciones contradictorias con el Poder Judicial.",
+            "trap": "Pactar 'arbitraje o Poder Judicial a elección de las partes'."
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "les-p4-n1-1",
+          "order": 1,
+          "title": "Bases del Arbitraje bajo el D.L. 1071",
+          "xpReward": 40,
+          "goldReward": 20,
+          "exercises": [
+            {
+              "id": "ex-p4n1-1",
+              "type": "fill_blank",
+              "prompt": "Completa el principio Kompetenz-Kompetenz (art. 41.1 D.L. 1071):",
+              "template": "El tribunal arbitral es el {{0}} competente para decidir sobre su propia {{1}}, incluso sobre excepciones relativas a la {{2}} del convenio arbitral.",
+              "wordBank": [
+                "único",
+                "competencia",
+                "existencia",
+                "juez",
+                "cuantía"
+              ],
+              "correctTokens": [
+                "único",
+                "competencia",
+                "existencia"
+              ],
+              "feedback": {
+                "sourceTitle": "D.L. 1071 - Ley de Arbitraje del Perú",
+                "normOrClause": "Art. 41.1 del D.L. 1071",
+                "explanation": "El tribunal arbitral tiene prioridad absoluta para juzgar su propia competencia."
+              }
+            },
+            {
+              "id": "ex-p4n1-2",
+              "type": "classify",
+              "prompt": "Clasifica si la materia es Arbitrable o No Arbitrable en contratación pública peruana:",
+              "categories": [
+                {
+                  "id": "arb",
+                  "label": "Materia Arbitrable"
+                },
+                {
+                  "id": "noarb",
+                  "label": "No Arbitrable (LCE)"
+                }
+              ],
+              "items": [
+                {
+                  "text": "Denegatoria de Ampliación de Plazo y mayores gastos generales",
+                  "categoryId": "arb"
+                },
+                {
+                  "text": "Decisión de la Contraloría que aprueba o deniega adicionales >15%",
+                  "categoryId": "noarb"
+                },
+                {
+                  "text": "Resolución de contrato y aplicación de penalidades",
+                  "categoryId": "arb"
+                },
+                {
+                  "text": "Liquidación final de obra y devolución de garantías",
+                  "categoryId": "arb"
+                }
+              ],
+              "feedback": {
+                "sourceTitle": "Ley de Contrataciones del Estado · D.L. 1071 Art. 2",
+                "normOrClause": "Arbitrabilidad en Obras Públicas",
+                "explanation": "Por mandato legal expreso, la decisión de la Entidad o Contraloría de aprobar o no prestaciones adicionales no es arbitrable (sí los plazos/costos derivados de su ejecución)."
+              }
+            },
+            {
+              "id": "ex-p4n1-3",
+              "type": "micro_caso",
+              "prompt": "Una parte demanda ante el Poder Judicial alegando nulidad del contrato de obra, ignorando la cláusula arbitral. ¿Qué excepción debe oponer la otra parte?",
+              "options": [
+                "Excepción de convenio arbitral (art. 16 D.L. 1071), solicitando el archivo judicial inmediato.",
+                "Excepción de oscuridad o ambigüedad.",
+                "Esperar a que el juez dicte sentencia de fondo."
+              ],
+              "correctIndex": 0,
+              "feedback": {
+                "sourceTitle": "D.L. 1071 - Ley de Arbitraje",
+                "normOrClause": "Art. 16 y Art. 41 D.L. 1071",
+                "explanation": "Ante la existencia de un convenio arbitral, el juez debe amparar la excepción y remitir la disputa a sede arbitral."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "unit-p4-arbitraje",
       "nodeCode": "P4-N2-01",
       "pillar": "P4_ARBITRAJE",
@@ -1211,6 +1981,100 @@
                 "sourceTitle": "Volumen 127 - Remedios que sí curan (2026)",
                 "normOrClause": "Art. 62.2 del D.L. 1071",
                 "explanation": "El control judicial en anulación es estrictamente externo y formal, jamás una segunda instancia sobre el fondo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-p4-n3-experto",
+      "nodeCode": "P4-N3-01",
+      "pillar": "P4_ARBITRAJE",
+      "level": 3,
+      "title": "Arbitraje Multiparte, Peritaje IBA y Defensa del Laudo",
+      "bossQuestId": "boss-03",
+      "guidebook": {
+        "summary": "En el nivel experto de arbitraje de construcción se gestionan cadenas de subcontratos (multiparte), producción documental bajo Reglas IBA, contrainterrogatorio de peritos de plazo/quantum y blindaje del laudo frente a anulación.",
+        "cards": [
+          {
+            "title": "Reglas IBA sobre Prueba",
+            "norm": "Art. 3.3 Reglas IBA · Tratado Arbitraje II",
+            "rule": "Las solicitudes de documentos (Redfern Schedule) deben ser estrechas, específicas, relevantes y materiales; se prohíben las fishing expeditions.",
+            "trap": "Pedir 'toda la correspondencia del proyecto' garantiza el rechazo del Tribunal."
+          },
+          {
+            "title": "Arbitraje Multiparte en Subcontratos",
+            "norm": "Vol. 122 (Brekoulakis & El Far)",
+            "rule": "Sin cláusulas arbitrales back-to-back compatibles con joinder/consolidación, no se puede forzar al subcontratista a unirse al arbitraje principal.",
+            "trap": "Asumir que un juez o tribunal puede acumular procesos por mera economía procesal sin consentimiento."
+          }
+        ]
+      },
+      "lessons": [
+        {
+          "id": "les-p4-n3-1",
+          "order": 1,
+          "title": "Estrategia Probatoria, Redfern Schedule y Multiparte",
+          "xpReward": 65,
+          "goldReward": 35,
+          "exercises": [
+            {
+              "id": "ex-p4n3-1",
+              "type": "order_steps",
+              "prompt": "Ordena el procedimiento estándar de Document Production (Redfern Schedule) bajo Reglas IBA:",
+              "stepsInOrder": [
+                "Solicitud de categoría estrecha y específica de documentos",
+                "Justificación de relevancia y materialidad para el caso",
+                "Objeciones de la contraparte (privilegio, carga excesiva)",
+                "Réplica del solicitante en el Redfern Schedule",
+                "Decisión del Tribunal Arbitral ordenando o denegando la exhibición"
+              ],
+              "feedback": {
+                "sourceTitle": "Tratado de Arbitraje II · Reglas IBA Art. 3",
+                "normOrClause": "Redfern Schedule (IBA Rules)",
+                "explanation": "El Redfern Schedule estructura en columnas la solicitud, relevancia, objeción, réplica y decisión del tribunal."
+              }
+            },
+            {
+              "id": "ex-p4n3-2",
+              "type": "micro_caso",
+              "prompt": "En un arbitraje multiparte, el Subcontratista quiere intervenir en el arbitraje entre Comitente y Contratista invocando economía procesal, pero el Comitente se opone y los convenios son incompatibles. ¿Procede?",
+              "options": [
+                "No. Por la naturaleza consensual del arbitraje (Brekoulakis & El Far, Vol. 122), sin consentimiento expreso o cláusulas coordinadas no procede la incorporación forzosa.",
+                "Sí, automáticamente por economía procesal.",
+                "Sí, si el subcontratista paga la mitad de los honorarios."
+              ],
+              "correctIndex": 0,
+              "feedback": {
+                "sourceTitle": "Volumen 122 (Brekoulakis & El Far, 2025)",
+                "normOrClause": "Consensualidad arbitral en subcontratos",
+                "explanation": "El consentimiento es la piedra angular del arbitraje; por eso debe pactarse desde el inicio mediante cláusulas back-to-back."
+              }
+            },
+            {
+              "id": "ex-p4n3-3",
+              "type": "caza_error",
+              "context": "Detecta el error en esta solicitud de Document Production bajo Reglas IBA:",
+              "segments": [
+                {
+                  "id": "s1",
+                  "text": "Solicitamos al Tribunal que ordene al Contratista exhibir"
+                },
+                {
+                  "id": "s2",
+                  "text": "todos los correos electrónicos, actas y reportes internos generados en su empresa entre 2021 y 2026"
+                },
+                {
+                  "id": "s3",
+                  "text": "para verificar si existió algún incumplimiento."
+                }
+              ],
+              "flawedSegmentId": "s2",
+              "feedback": {
+                "sourceTitle": "Tratado de Arbitraje II · Reglas IBA Art. 3.3",
+                "normOrClause": "Prohibición de Fishing Expeditions",
+                "explanation": "Las solicitudes genéricas y masivas violan el requisito de categoría estrecha y específica del art. 3.3 de las Reglas IBA."
               }
             }
           ]
